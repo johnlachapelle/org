@@ -1,0 +1,248 @@
+#+TITLE: adven.org
+#+STARTUP: overview
+#+ARCHIVE: adven.org::datetree/
+* ideas
+* adventure
+** https://www.luckystrikeent.com/locations/fenway/
+** https://www.lastdropboston.com
+** https://www.wickedlocal.com/cambridgechronicle/
+** https://gatherboston.com
+** https://regenttheatre.com
+** https://www.fathomsbarandgrille.com New Bedford
+** https://hipfinz.com/reservations/ Salem
+** https://www.theblackwhale.com new bedford
+** https://www.belleisleseafood.net winthrop
+** http://www.waterstreetkitchen.com woods hole
+** http://www.tidesnahant.com nahant
+** https://www.bostonathenaeum.org
+** https://arboretum.harvard.edu
+** MIT museum
+** Jamaica Pond, kayaks etc.
+** Isabella stewart Gardner Museaum
+** the riverway, brookline
+** olmstead park
+** New Year's Eve!
+** submit passport docs                                                :FROG:
+** passport photo
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2023-02-05 Sun 17:46]
+:END:
+** marblehead
+** portsmouth
+** newburyport
+** woods hole
+** Newport
+** Sag Harbor
+** Providence
+* CAPTURED
+* adven practices
+** TODO motorcycle ride
+SCHEDULED: <2026-01-02 Fri 13:30 +1w>
+:PROPERTIES:
+:LAST_REPEAT: [2025-12-28 Sun 12:58]
+:END:
+- State "DONE"       from "TODO"       [2025-12-13 Sat 05:42]
+- State "DONE"       from "TODO"       [2025-10-22 Wed 19:08]
+- State "DONE"       from "TODO"       [2025-10-13 Mon 11:45]
+- State "DONE"       from "TODO"       [2025-10-05 Sun 08:00]
+- State "DONE"       from "TODO"       [2025-09-29 Mon 11:33]
+- State "DONE"       from "TODO"       [2025-09-22 Mon 08:20]
+- State "DONE"       from "TODO"       [2025-08-11 Mon 10:38]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-28 Sun 12:58]
+- State "DONE"       from "WAITING"    [2025-12-28 Sun 12:58]
+- State "DONE"       from "WAITING"    [2025-12-09 Tue 18:20]
+- State "DONE"       from "WAITING"    [2025-12-09 Tue 18:20]
+- State "DONE"       from "WAITING"    [2025-11-23 Sun 17:22]
+- State "DONE"       from "WAITING"    [2025-11-17 Mon 06:36]
+- State "DONE"       from "WAITING"    [2025-11-08 Sat 18:27]
+- State "DONE"       from "WAITING"    [2025-11-04 Tue 07:51]
+- State "DONE"       from "WAITING"    [2025-11-04 Tue 07:51]
+- State "DONE"       from "WAITING"    [2025-09-14 Sun 15:01]
+- State "DONE"       from "WAITING"    [2025-09-08 Mon 07:34]
+- State "DONE"       from "WAIT"       [2025-09-01 Mon 10:50]
+- State "DONE"       from "WAIT"       [2025-08-19 Tue 10:46]
+- State "DONE"       from "WAIT"       [2025-08-19 Tue 10:46]
+- State "DONE"       from "WAIT"       [2025-08-05 Tue 16:38]
+- State "DONE"       from "WAIT"       [2025-08-05 Tue 16:38]
+- State "DONE"       from "WAIT"       [2025-06-29 Sun 14:12]
+- State "DONE"       from "WAIT"       [2025-06-24 Tue 22:12]
+- State "DONE"       from "WAIT"       [2025-06-16 Mon 08:06]
+- State "DONE"       from "WAIT"       [2025-06-09 Mon 11:46]
+- State "DONE"       from "WAIT"       [2025-06-09 Mon 11:46]
+- State "DONE"       from "WAIT"       [2025-06-09 Mon 11:46]
+- State "DONE"       from "WAIT"       [2025-05-21 Wed 21:31]
+- State "DONE"       from "WAIT"       [2025-05-21 Wed 21:31]
+- State "DONE"       from "WAIT"       [2025-04-23 Wed 07:49]
+- State "DONE"       from "WAIT"       [2025-03-19 Wed 12:35]
+- State "DONE"       from "WAIT"       [2025-03-11 Tue 10:46]
+- State "DONE"       from "WAIT"       [2025-03-11 Tue 10:46]
+- State "DONE"       from "WAIT"       [2025-03-02 Sun 17:34]
+- State "DONE"       from "WAIT"       [2025-03-02 Sun 17:34]
+- State "DONE"       from "WAIT"       [2025-03-02 Sun 17:34]
+- State "DONE"       from "WAIT"       [2024-12-03 Tue 11:03]
+:END:
+** TODO Adventure SWOT planning
+SCHEDULED: <2026-01-04 Sun 17:00 +1w>
+:PROPERTIES:
+:LAST_REPEAT: [2025-12-28 Sun 12:58]
+:END:
+- State "DONE"       from "TODO"       [2025-10-22 Wed 19:08]
+- State "DONE"       from "TODO"       [2025-10-13 Mon 20:02]
+- State "DONE"       from "TODO"       [2025-10-05 Sun 19:02]
+- State "DONE"       from "TODO"       [2025-09-29 Mon 11:33]
+- State "DONE"       from "TODO"       [2025-09-22 Mon 08:18]
+- State "DONE"       from "TODO"       [2025-09-17 Wed 06:58]
+- State "DONE"       from "TODO"       [2025-09-17 Wed 06:58]
+- State "DONE"       from "TODO"       [2025-08-11 Mon 10:38]
+- State "DONE"       from "TODO"       [2025-07-20 Sun 20:57]
+- State "DONE"       from "TODO"       [2025-07-20 Sun 20:57]
+- State "DONE"       from "TODO"       [2025-07-20 Sun 20:57]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-28 Sun 12:58]
+- State "DONE"       from "WAITING"    [2025-12-28 Sun 12:57]
+- State "DONE"       from "WAITING"    [2025-12-14 Sun 13:42]
+- State "DONE"       from "WAITING"    [2025-12-09 Tue 18:21]
+- State "DONE"       from "WAITING"    [2025-12-09 Tue 18:21]
+- State "DONE"       from "WAITING"    [2025-11-23 Sun 17:12]
+- State "DONE"       from "WAITING"    [2025-11-17 Mon 06:36]
+- State "DONE"       from "WAITING"    [2025-11-17 Mon 06:36]
+- State "DONE"       from "WAITING"    [2025-11-04 Tue 07:51]
+- State "DONE"       from "WAITING"    [2025-11-04 Tue 07:51]
+- State "DONE"       from "WAITING"    [2025-09-04 Thu 07:21]
+- State "DONE"       from "WAITING"    [2025-09-04 Thu 07:20]
+- State "DONE"       from "WAIT"       [2025-08-20 Wed 11:12]
+- State "DONE"       from "WAIT"       [2025-08-05 Tue 17:05]
+- State "DONE"       from "WAIT"       [2025-08-05 Tue 17:05]
+- State "DONE"       from "WAIT"       [2025-07-02 Wed 09:53]
+- State "DONE"       from "WAIT"       [2025-07-02 Wed 09:53]
+- State "DONE"       from "WAIT"       [2025-06-16 Mon 08:07]
+- State "DONE"       from "WAIT"       [2025-06-09 Mon 11:49]
+- State "DONE"       from "WAIT"       [2025-06-09 Mon 11:49]
+- State "DONE"       from "WAIT"       [2025-06-09 Mon 11:49]
+- State "DONE"       from "WAIT"       [2025-05-21 Wed 21:35]
+- State "DONE"       from "WAIT"       [2025-05-21 Wed 21:35]
+- State "DONE"       from "WAIT"       [2025-05-06 Tue 09:07]
+- State "DONE"       from "WAIT"       [2025-04-29 Tue 08:31]
+- State "DONE"       from "WAIT"       [2025-04-22 Tue 16:06]
+- State "DONE"       from "WAIT"       [2025-04-22 Tue 16:06]
+- State "DONE"       from "WAIT"       [2025-04-22 Tue 16:06]
+- State "DONE"       from "WAIT"       [2025-04-01 Tue 11:13]
+- State "DONE"       from "WAIT"       [2025-04-01 Tue 11:13]
+- State "DONE"       from "WAIT"       [2025-03-19 Wed 12:36]
+- State "DONE"       from "WAIT"       [2025-03-11 Tue 10:43]
+- State "DONE"       from "WAIT"       [2025-01-22 Wed 22:47]
+- State "DONE"       from "WAIT"       [2025-01-22 Wed 22:47]
+- State "DONE"       from "WAIT"       [2025-01-22 Wed 22:47]
+- State "DONE"       from "WAIT"       [2025-01-22 Wed 22:47]
+- State "DONE"       from "WAIT"       [2025-01-22 Wed 22:47]
+- State "DONE"       from "WAIT"       [2024-12-16 Mon 20:50]
+- State "DONE"       from "WAIT"       [2024-12-16 Mon 20:50]
+- State "DONE"       from "WAIT"       [2024-12-03 Tue 11:12]
+- State "DONE"       from "WAIT"       [2024-11-27 Wed 14:04]
+- State "DONE"       from "WAIT"       [2024-11-22 Fri 10:32]
+- State "DONE"       from "WAIT"       [2024-11-22 Fri 10:32]
+- State "DONE"       from "WAIT"       [2024-09-16 Mon 09:14]
+- State "DONE"       from "WAIT"       [2024-09-16 Mon 09:14]
+- State "DONE"       from "WAIT"       [2024-09-08 Sun 11:22]
+- State "DONE"       from "WAIT"       [2024-09-08 Sun 11:21]
+- State "DONE"       from "WAIT"       [2024-09-08 Sun 11:21]
+- State "DONE"       from "WAIT"       [2024-08-05 Mon 15:45]
+- State "DONE"       from "WAIT"       [2024-08-05 Mon 15:45]
+- State "DONE"       from "WAIT"       [2024-08-05 Mon 15:45]
+- State "DONE"       from "WAIT"       [2024-07-14 Sun 20:50]
+- State "DONE"       from "WAIT"       [2024-07-14 Sun 20:50]
+- State "DONE"       from "WAIT"       [2024-07-05 Fri 16:30]
+- State "DONE"       from "WAIT"       [2024-07-05 Fri 16:30]
+- State "DONE"       from "WAIT"       [2024-07-05 Fri 16:30]
+- State "DONE"       from "WAIT"       [2024-07-05 Fri 16:30]
+- State "DONE"       from "WAIT"       [2024-07-05 Fri 16:30]
+- State "DONE"       from "WAIT"       [2024-06-01 Sat 15:38]
+- State "DONE"       from "WAIT"       [2024-06-01 Sat 15:38]
+- State "DONE"       from "WAIT"       [2024-06-01 Sat 15:38]
+- State "DONE"       from "WAIT"       [2024-05-08 Wed 19:42]
+- State "DONE"       from "WAIT"       [2024-05-03 Fri 20:24]
+- State "DONE"       from "WAIT"       [2024-05-03 Fri 20:24]
+- State "DONE"       from "WAIT"       [2024-03-17 Sun 18:32]
+- State "DONE"       from "WAIT"       [2024-03-11 Mon 07:07]
+- State "DONE"       from "WAIT"       [2024-03-04 Mon 23:32]
+- State "DONE"       from "WAIT"       [2024-03-04 Mon 23:31]
+- State "DONE"       from "WAIT"       [2024-02-23 Fri 16:14]
+- State "DONE"       from "WAIT"       [2024-02-15 Thu 22:11]
+- State "DONE"       from "WAIT"       [2024-02-04 Sun 15:07]
+CLOCK: [2024-02-04 Sun 14:31]--[2024-02-04 Sun 15:07] =>  0:36
+- State "DONE"       from "WAIT"       [2024-01-28 Sun 16:31]
+- State "DONE"       from "WAIT"       [2024-01-28 Sun 16:31]
+- State "DONE"       from "WAIT"       [2024-01-17 Wed 19:56]
+- State "DONE"       from "WAIT"       [2024-01-11 Thu 22:27]
+- State "DONE"       from "WAIT"       [2024-01-11 Thu 22:27]
+- State "DONE"       from "WAIT"       [2023-12-26 Tue 11:57]
+- State "DONE"       from "WAIT"       [2023-12-26 Tue 11:55]
+- State "DONE"       from "WAIT"       [2023-12-11 Mon 07:40]
+- State "DONE"       from "WAIT"       [2023-12-04 Mon 12:02]
+:END:
+build up strength. Build up method. Expand what is normal. Learn to take breaks
+* new actions [0/3]
+:PROPERTIES:
+:ORDERED: t
+:END:
+** TODO Restock go bag
+[2024-04-04 Thu 18:52]
+** TODO Picking up my motorcycle is normal
+[2024-08-12 Mon 09:39]
+** TODO medium rare, watertown, steak frites
+* 2025
+** 2025-02 February
+*** 2025-02-26 Wednesday
+**** [2025-02-26 Wed] magnolias
+ great place. Fried chicken was remarkable. Trixi had bouilibase (sp?) and thought it was one of the great meals. crab chowder?
+**** [2025-02-26 Wed] Gin Joint
+ great cocktails. Trixi fell in love. The bar had herbs all over. Love that. Want to keep herbs this summer!!! Sitting outside was so warm...
+*** 2025-02-27 Thursday
+**** [2025-02-27 Thu] Henry's for coffee Thu and Fri
+almond and ham & cheese crossaint today. how we could eat after Wedensday I don't know.
+great crossaints. beautiful bar. Crazy paintings including Trump.
+ Established in 1932, Henry’s is the oldest continuous restaurant in Charleston and the state of South Carolina.
+**** [2025-02-27 Thu] thursday navy pier, Fleet Landing https://fleetlanding.net
+ outside. watching low tide. bloody mary. hush puppies.
+**** [2025-02-27 Thu] Gin Joint
+2nd time. inside bar this time. Bar is incredible.
+ great cocktails. Trixi fell in love. The bar had herbs all over. Love that. Want to keep herbs this summer!!! Sitting outside was so warm...
+**** 2nd stop on bar hopping https://www.brasserielabanque.com
+downstairs weird bar. but more
+**** [2025-02-27 Thu] Husk after Gin Joint https://huskcharleston.com
+nice walk from the Gin Joint. Stopped in
+*** 2025-02-28 Friday
+**** [2025-02-28 Fri] Henry's for coffee
+ great crossaints. beautiful bar. Crazy paintings including Trump.
+ Chocolate Crossaint today
+ Established in 1932, Henry’s is the oldest continuous restaurant in Charleston and the state of South Carolina.
+**** [2025-02-28 Fri] Cigar Bar Friday Noon
+** 2025-03 March
+*** 2025-03-01 Saturday
+*** 2025-03-02 Sunday
+**** [2025-03-02 Sun] captured charleston trip. We did a lot on Thursday! Now back to cold Boston
+** 2025-07 July
+*** 2025-07-11 Friday
+**** [2025-07-11 Fri] sunday tour
+https://www.parlaboston.com  Parla
+https://www.stanzadeisigari.com
+https://nicoboston.com
+https://www.redfoxnorthend.com
+
+
+* Adventure Plans
+** DONE Northhampton
+CLOSED: [2025-05-17 Sat 14:34] SCHEDULED: <2025-05-11 Sun>--<2025-05-12>
+- State "DONE"       from ""           [2025-05-17 Sat 14:34]
+** TODO Eric to Boston
+** DONE See Kenny
+CLOSED: [2025-06-09 Mon 11:46] SCHEDULED: <2025-05-25 Sun>--<2025-06-01 Sun>
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-06-09 Mon 11:46]
+:END:
+
+* 2022                                                              :archive:
+* 2024                                                              :archive:
+** 2024-11 November
+* TODO [#B] Passport                                          :futureproject:

@@ -1,0 +1,1873 @@
+#+title: capture.org
+org-archive-location:
+#+ARCHIVE: %s_done:
+org-export-with-archived-trees
+
+* 10x is easier than 2x
+Here’s a structured mind map summarizing the key concepts from 10x Is Easier Than 2x by Dan Sullivan and Dr. Benjamin Hardy: ￼
+
+⸻
+
+🧠 Foundational Principles of 10x Thinking
+	•	10x vs. 2x Growth
+	•	2x growth focuses on incremental improvements, often leading to increased workload and complexity.
+	•	10x growth necessitates a complete reimagining of approaches, fostering innovation and simplification.  ￼ ￼
+	•	The 80/20 Rule
+	•	Identify and concentrate on the vital 20% of activities that yield 80% of results.
+	•	Eliminate or delegate the remaining 80% that contributes minimally.  ￼
+	•	Mindset Shift
+	•	Transition from a scarcity mindset to one of abundance.
+	•	Focus on desires and possibilities rather than limitations and needs.  ￼
+
+⸻
+
+🚀 Practical Applications of 10x
+	•	Clarify Your Unique Ability
+	•	Determine what you do best and enjoy most.
+	•	Align your efforts to maximize this unique strength.  ￼ ￼
+	•	Create a “Free Zone”
+	•	Delegate or eliminate tasks outside your unique ability.
+	•	Focus solely on activities that drive exponential growth.  ￼
+	•	Set Transformative Goals
+	•	Establish ambitious objectives that compel innovative thinking.
+	•	Use these goals as a filter for decision-making and prioritization.  ￼
+
+⸻
+
+🔓 Overcoming Obstacles to 10x Growth
+	•	Embrace the Four C’s
+	•	Commitment: Fully dedicate yourself to the 10x vision.
+	•	Courage: Face fears and uncertainties inherent in ambitious pursuits.
+	•	Capability: Develop new skills and leverage strengths.
+	•	Confidence: Build self-assurance through progress and achievements.  ￼ ￼
+	•	Redefine Success Metrics
+	•	Measure progress based on personal growth and learning.
+	•	Avoid comparisons with others; focus on individual advancement.  ￼
+	•	Build a Supportive Team
+	•	Surround yourself with individuals who align with your 10x vision.
+	•	Foster a culture that encourages innovation and shared growth.  ￼
+
+⸻
+
+For a visual representation of these concepts, you can explore this mind map:  ￼
+
+Additionally, here’s a concise video summary that delves into the core ideas of 10x Is Easier Than 2x:
+* 2024
+** Q1
+*** 2024-01 January
+*** 2024-02 February
+*** 2024-03 March
+** Q2
+*** 2024-04 April
+*** 2024-05 May
+*** 2024-06 June
+** Q3                                                               :ARCHIVE:
+*** 2024-07 July
+*** 2024-08 August
+*** 2024-09 September
+** Q4
+*** 2024-10 October
+*** 2024-11 November
+*** 2024-12 December
+* 2024 Q1
+** 2024-W01:$500
+*** 2024-01-02 Tuesday
+**** notes on plan                                                     :NOTE:
+ [2024-01-02 Tue]
+ slept late again; cold feels OK after afternoon and morning rest. Waiting for niquil to clear away. thinking about the plan. pull-ups. push ups. I don't want to plan for a specific amount 'cause I don't want to break my body, bu
+ t I'd like to be able to plan something specific. also a reward.
+
+ also I'm thinking that I need to plan this for worst case conditions. not best case but worst case. I need strength for worst case, not just better forearms.
+**** planning system                                                   :NOTE:
+ [2024-01-02 Tue]
+ still thinking whether work/ home comp planning system is best? But that's not the thing that will change this year. Just what is easiest.
+*** 2024-01-04 Thursday
+**** weird dreams. see below. Ends up being a feeling of great peace.  :NOTE:
+ [2024-01-04 Thu]
+ something about joining navy seal training, then 2nd something about being in a place where they were treating Adam's toes cut off, but very peaceful at the end. Like beings who measured by gifts, not by money. Left me spacey when I woke up late at 9am but feeling very peaceful. I wanted to embrace that feeling of great peace. Even in my pursuit of change, I wanted to embrace that feeling. See more clearly.
+**** what I felt this morning. just do one thing after another. no thinking, no pulling rabbits out of hats. :NOTE:
+ [2024-01-04 Thu]
+** 2024-W02
+*** 2024-01-14 Sunday
+**** only up at 9am :-(. see note                                      :NOTE:
+ [2024-01-14 Sun]
+why again? I went to sleep at 10pm. I need to get to sleep an hour earlier. but still. I think part of it is still depression. I'm not thrilled when I wake.
+i'm not aching for the ball. I'm not jumping out of bed. Ye, I can get to sleep earlier. that's a start. but also gratidue whe I wake.
+
+my memory of steaming kettle. of plymouth. it was appreciation.
+
+it would be nice to have one weekend when I'm not going to ORH. or seeing trixi. one complete day and night to myself.
+
+in any case... time to go.
+**** my project: "this is a worthy challenge".                         :NOTE:
+ [2024-01-14 Sun]
+****                                                                   :NOTE:
+ [2024-01-14 Sun]
+** 2024-W03 $250
+*** 2024-01-16 Tuesday
+**** finance problems. no cash. many eric payments.                    :NOTE:
+ [2024-01-16 Tue]
+
+ eric: 885 + 5551
+ adam:
+
+jan $4000
+$1000  now eric
+$2000 jan 20
+$500 amy
+$500 loans
+
+feb $8500
+$1500 feb 1
+$3000 feb 15
+$2000 feb 20
+$1000 amy
+$1000 loans
+
+mar $8500
+$3000 mar 15
+$1500 mar 1
+$2000 mar 20
+$1000 amy
+$1000 loans
+
+apr $5600
+$1500 apr 1
+$2000 apr 20
+$1000 amy
+$1000 loans
+
+may $5600
+$1500 may 1
+$2100 jan 20
+$1000 amy
+$1000 loans
+
+jun $4600
+$2100 jan 20
+$1000 amy
+$1000 loans
+*** 2024-01-17 Wednesday
+**** to trixi                                                          :NOTE:
+ [2024-01-17 Wed]
+ Hopefully-less-chipmink Trixi,
+
+ Just a short note. Leaving at 0630 for ORH. So up and ready. I took many sleep meds to get to sleep early. but nice to actually be up when I wish to be. Small coffee, pack, and go.
+
+ I appreciate you letting me work on Monday. Still panic mode, but a little less as I mentally knew where I was starting on Tuesday morning. So thanks. Also, having more time to look at your scarf, it is very nice. We'll make sure it gets back to you Friday one way or the other.
+
+ I wish I didn't need to drive around and lose time working right now. But Dr. Baker is my connection to Ambien. And right now, in January, I need that connection. Also he is the nicest guy.
+
+ OK, off to the races. Cards for you tonight, work for me. Hopefully we will both make money from our endeavors! Graceful 2nd day of new equipment to you, and pain level downward.
+
+ Early John
+*** 2024-01-21 Sunday
+**** to trixi                                                          :NOTE:
+ [2024-01-21 Sun]
+
+ Sunday Trixi,
+
+ Hoping your day is graceful and not too much pain. I know that pain and pain meds both just make you want to sleep. At least for me, but I'm a whiner.
+
+ I'm going back to the laundromat to finally get my winter patterned snow sweather out of the washer. Either it stands the washing or it doesn't, then I'll either wear it or get rid of it. If it cannot work, it cannot stay. I know it sounds like The Hunger Games, but it's not a special fabric which needs attention. I did a general color wash as well. The sweater got it's own little special wash. Jeepers, it's more sensitive than an orchid! I now have clothing hanging all over the living room, including the rack taking up all the space. No room for Trixi in the inn tonight :-(    . Good news is that the winter pajamas are clean and ready to rock. Would they have a chance to rock at your house Tuesday night?
+
+ I've done some work (never enough) and will do a little more. I just spent some finacial time. Working out how to arrange debts; I've got to get my credit card debt down. I still have to look into 401k reduction but I have the numbers. What I forgot is that when I reduce 401k it also reduces company matching. I know, company matching is unheard of nowadays. Probably when the Draper accountants get to it, they will reduce or cancel that. So far they've only gone after everyone's phones. So at least I know the numbers on 401k. I'll figure out how to access it (set up about 2 centuries ago) and can be more active with it. Another small task done today was to change the 401k beneficiaries to Eric and Adam, and change my status to single. So I have control of 401k changes now without having to ask permission.
+
+ I did reduce my tax federal withholding, so I'll see a little more in my paycheck from that.
+
+ But most of all looked at overall debt and sources, and have a spreadsheet to list out principle and interest payments. So I can attack them by increasing cash, and finally attack harder after Eric's college is paid. I can also catch up in the summer when I'm not paying for Adam's college again till September.
+
+ I know, it sounds like a mess, and sounds like I've spent a large part of the day pondering it. But the goal remains to be positive cash flow this year, even through all these up-and-down bills. At least, now since the divorce is official, I can go through these things. It was all tied up, very frustratingly in the marriage. I couldn't do anything without Amy's approval. What a mess. The only benefit, but the most important one, is that the kids didn't see any sudden changes in their own operations, either from home or college. That is worth almost anything.
+
+ And spent random time doing 3 days of dishes. Advantage: the olive tree board now has a good coat of wood block oil. It was as dry as a bone. A little TLC goes a long way :-).
+
+ Oh yeah, also set up Saturday morning with Adam. Haven't set time yet. I may have to leave earlier but didn't plan on it upsetting Everett St. plans.
+
+ OK, I'm done with word vomit. Onward and forward. Let me know what's happening, what plans Planning Trixi is developing, how you are set up to start the week. If you want to find a way to get together sometime mid-week. Any new news on Steph and Mark, on cooking for the week, status of Phil, anything else that comes to mind.
+
+Oh yes.... Friday night/ Saturday morning, for me, was very nice. Banging around, doing tasks and shopping and catching Beacon Hill hotel, just chatting and hanging out in my 200 sq feet. All very nice to me. I know you were carrying frustrating pain and somehow staggered through it. Thanks. Don't ever push yourself to come over when it's a burden. But 33 Garden St. appreciates it when you do come over. And it's tenant :-)
+
+ Tasmanian John
+** 2024-w03 $250
+** 2024-W04 $500
+*** 2024-01-22 Monday $250
+**** zolpidem, how did I lose 5 pills?                                 :NOTE:
+ [2024-01-28 Sun]
+
+ What did I do yesterday? how did I lose five pills? I feel like there should have been another bag. I don't think I took that many.
+ If I only do have pills for nine days, and have to get them to pass for 15 days, then 9/15, actually even worse, it's 15 + 5 days. so 9/20. Half a pill/ day. I'm pretty mad at myself for losing them. It has to be at least 5 pills I've lost.
+ It's possible that pill rattled around in my shaving kit. I can only keep looking.
+
+ 2nd part of the plan would be to wear myself out with exercise. My main problem here is that I have so much work, that I am having a hard time to move with exercise. I have to find a way to take breaks, as part of my discipline.
+
+ and clean up. I cannot find anything because everything is everywhere.
+
+ OK, now back to work...
+*** 2023-01-23
+*** 2024-01-24 $250
+*** 2024-01-28 Sunday
+**** zolpidem, how did I lose 5 pills?                                 :NOTE:
+ [2024-01-28 Sun]
+
+ What did I do yesterday? how did I lose five pills? I feel like there should have been another bag. I don't think I took that many.
+ If I only do have pills for nine days, and have to get them to pass for 15 days, then 9/15, actually even worse, it's 15 + 5 days. so 9/20. Half a pill/ day. I'm pretty mad at myself for losing them. It has to be at least 5 pills I've lost.
+ It's possible that pill rattled around in my shaving kit. I can only keep looking.
+
+ 2nd part of the plan would be to wear myself out with exercise. My main problem here is that I have so much work, that I am having a hard time to move with exercise. I have to find a way to take breaks, as part of my discipline.
+
+ and clean up. I cannot find anything because everything is everywhere.
+
+ OK, now back to work...
+
+
+*** 2024-01-31 Wednesday
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-02-04 Sun 15:21
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: finance
+:ARCHIVE_CATEGORY: FINA
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "LATER"      [2024-03-04 Mon 23:05]
+- State "DONE"       from "WAIT"       [2024-01-31 Wed 11:51]
+CLOCK: [2024-01-31 Wed 11:33]--[2024-01-31 Wed 11:51] =>  0:18
+:END:
+
+**** 2024-01-22 Monday
+***** change federal withholding by $500 to get money.
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-01-22 Mon 21:38
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: finance/get cash
+:ARCHIVE_CATEGORY: get cash
+:ARCHIVE_TODO: TODO
+:END:
+***** something
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-01-22 Mon 21:41
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: finance
+:ARCHIVE_CATEGORY: FINA
+:END:
+#+PROPERTY: Effort_ALL 0 0:10 0:30 1:00 2:00 3:00 4:00 5:00 6:00 7:00
+#+COLUMNS: %40ITEM(Task) %17Effort(Estimated Effort){:} %CLOCKSUM
+****** get cash from life ins
+****** get cash from cancelling 401k contributions
+****** get cash from changing withholdings
+****** get cash from cancelling amy medical payments
+****** estimate taxes
+***** get cash from life  ins
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-01-22 Mon 22:01
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: finance
+:ARCHIVE_CATEGORY: FINA
+:ARCHIVE_TODO: TODO
+:END:
+****** get cash from cancelling 401k contributions
+****** get cash from changing withholdings
+****** get cash from cancelling amy medical payments
+****** [#E] estimate taxes
+* 2024 Q2
+** 2024-04 April
+*** 2024-04-16 Tuesday
+**** DONE [#C] estimate taxes for year
+CLOSED: [2024-04-16 Tue 07:21]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-04-25 Thu 20:46
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Finance/finance to do
+:ARCHIVE_CATEGORY: FINA
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-04-16 Tue 07:21]
+:END:
+**** DONE [#A] WAIT  update tiaa request
+CLOSED: [2024-04-16 Tue 07:20]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-04-25 Thu 20:46
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Finance/finance to do
+:ARCHIVE_CATEGORY: FINA
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-04-16 Tue 07:20]
+:END:
+**** DONE change withholding
+CLOSED: [2024-04-16 Tue 07:22]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-04-25 Thu 20:46
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Finance/finance to do
+:ARCHIVE_CATEGORY: FINA
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-04-16 Tue 07:22]
+- State "DONE"       from "WAIT"       [2024-01-28 Sun 16:12]
+:END:
+*** 2024-04-20 Saturday
+**** DONE [#E] reduce 401k contribution
+CLOSED: [2024-04-20 Sat 11:46]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-04-25 Thu 20:46
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Finance/finance to do
+:ARCHIVE_CATEGORY: FINA
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-04-20 Sat 11:46]
+:END:
+**** DONE do a tax estimate for 2024. figure out if when divorced I can change 401k or withholding.
+CLOSED: [2024-04-20 Sat 11:43]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-04-25 Thu 20:46
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Finance/finance to do
+:ARCHIVE_CATEGORY: FINA
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-04-20 Sat 11:43]
+:END:
+
+*** 2024-04-25 Thursday
+**** DONE get divorce decree
+CLOSED: [2024-04-25 Thu 20:44]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-04-25 Thu 20:46
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Finance/finance to do
+:ARCHIVE_CATEGORY: FINA
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-04-25 Thu 20:44]
+:END:
+
+**** DONE find adam s's check; thank his google acct.
+CLOSED: [2024-04-25 Thu 20:44]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-04-25 Thu 20:46
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Finance/finance to do
+:ARCHIVE_CATEGORY: FINA
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-04-25 Thu 20:44]
+:END:
+
+** 2024-W17
+*** 2024-04-26 Friday
+**** NOTE: make everything a system. a process. even diagram it out.   :pers:
+**** NOTE: make building community a process. a system. diagram it out :comm:
+**** NOTE: weekend trixi                                               :comm:
+Weekend Trixi,
+
+Hoping all is well on another Friday night at almost 20:00. I have to admit I'm munching a house special calzone from Primo's Pizza. I defend myself in that I spent the week eating out of the food tray in my refrigerator. Corn salad, broccoli, grapes, stuffed grape leaves, cherry tomatoes etc. Working to improve my eating as part of the whole "fight back on Pudding John" effort. As well as the "spend less than $30/day" effort. Yesterday I bought a footstool from Charles St Supply which wiped out my $30. Today the calzone and a bottle of bleach wiped out my $30. Not the dapper James Bond type you originally thought, no? So the calzone will last me, along with pickled eggs and grapes, for the weekend.
+
+I've been pushing myself also to the "get up and exercise before 6am" thing, and trying to close a majority of my work by noon or early afternoon. Maybe some later meetings while I'm drinking my Rum and Pineapple Juice (Tuesday's $30 ha ha). That is hard. My body doesn't always want to jump up. The body says "why? What's the purpose? What is so fucking terribely important???". I need a gun, not the four alarms I already set. But some day's are better than others, and I'm very demanding of myself here for good reasons.
+
+As you know the trigger at work has been pulled; I need to have anything personal out of what used to be my office by May 6th. That is a shot across the bow. I know it's not intended to be a threat specifically to me, but it feels like a threat. Much easier to let go of someone when they don't actually have an office. As you know I've been working to stabilize my finances against summer storms.  That work is going slow but it has progressed this week. I'm not proud of my actual work this week (hard to rise and exericse at 6am without a noontime nap ha ha), but it's presently stable. When other things are less pressing (spending so much energy rushing around to turn off alarms) I'll focus on pushing fresh work as you are. The thought crossed my mind (not a new thought) that helping to educate in some way is very rational at this point in my life. Education (formal and informal) may also be more flexible if I work less, or in a less structured manner. I can possibly invent some sort of purpose there. Just thoughts.
+
+I appreciate your long response to my last mail. I'm glad you got "the boot" in the best of ways. I'm glad how things worked out with Nicky being your boss; it really added some rational distance from Daisy. As much as I liked Daisy as a friend and past colleague, she become less-than-wanted as a boss. They are both lucky to have you at the airport helping them and helping G2.
+
+I imagine you out and about tearing up East Boston with Cesar, Stephanie, Wildana, or another cohort tonight, while I'm eating my calzone, watching the latest "Star Trek Discovery" and getting ready for sleep. Heading out early for Worcester tomorrow for a blood draw at the UMASS blood clinic, then immediately back to Boston. (Zipcar hits my spending limit tomorrow). Boring but important weekend catching up on work, on cleaning, on exercise, and sleeping early/ getting up early.
+
+Let me know if you would like to, and have time for a phone chat this weekend? Do you want to catch up via phone? Is that useful or a hindrance?
+
+I have you on the calendar regarding May 4th(?). Planning on 1928 (rice on Friday and Sunday ha ha), welcome to hang around after.
+
+OK, back to Star Treck, calzone, and bed. Quiet times.
+
+Calzone John
+** 2024-W18
+*** 2024-04-30 Tuesday
+**** NOTE: watching youtube at 2am doesn't help movement on my end-of-summer goal!!! :pers:
+I wonder if this is part of sacrifice. commitment means sacrifice. what is this giving me back? why, of all things, would I put my time into this?
+What I'm missing; I could be meditating; reading; listening; walking, stretching. why would I do youtube instead?
+also, is deleting youtub what I need? probably yes, better to trick myself, make hurdles, than depend entirely on willpower.
+**** NOTE: plan. A more complete plan may help motivation. Then, when I put time elsewhere, I can see exactly what I'm sacrificing. :pers:
+**** NOTE: help trixi with job. how could I do that? what kind of goal would be helpful? what kind of plan? :comm:
+*** 2024-05-02 Thursday
+**** NOTE: Thursday Trixi                                              :comm:
+Thursday Trixi (what is the description for Thursday's Child??),
+
+A couple things happening in the last couple of days made me think of you. And of course thinking of 1928 Saturday.
+
+Things have changed again on the Burger King project. I seem to be suddenly in a management role. All task organization and handing work to people. How did that happen? As you've said before about your work; stuff I can do in my sleep. Basically the project got re-organized and somehow I got bumped up. It is hilarious that for some reason they don't actually want to call the role "task lead". It is, and has been, a weird project. Doesn't matter, but I thought of the management role you do as I temporarily got dragged up (a very little). It'll be temporary. Remember, the world is ending by the end of summer anyway (dark humor).
+
+I did read more about the "actual" job market as opposed to the "economist view" job market. The rise of online applications, online parsing/ sorting on the part of employers, fake job advertisements to bump company's "growth" viewpoint and many other elemnts have made the job market more inpenetrable. Folk cannot see what is actually going on. Everyone is applying for everything. Job sites are like dating sites; all busyness with no useful outcomes. I'm not meaning to be depressing... it actually helps (me at least) to actually see what is going on. It does remind me that I've not actually helped you at all, or come up with any useful information other than best wishes. For me, that part of my four month personal plan hasn't kicked in yet. It does seem that the best position to be is to have a job while searching for a job. I like that you are keeping steady with job applications. I hope to add something actually useful to your work; some perspective or actual job clues.
+
+I've got to run for a minute. Primo's Pizza has a meatball sub waiting for me. Hopefully the rain will hold off for a moment so I can get it. My week has been OK. Some things are moving ahead in regard to finances, obviously work in May. Plants are still moving forward, you'll see on Saturday. My 6am "wake and exercise" still has not come to pass well. Once I get going my brain kicks in and starts attacking the day. But the "getting brain to kick in" part which gets me to start doesn't happen when the alarm (or alarms) go off. I'm thinking of sleeping in my walking clothes and putting an alarm outside. Force me to walk until my brain kicks in. Why is this so hard?
+
+Still all quiet. Some work this weekend. Maybe visit the motorcycle place to see if anything has changed. Get ready for graduation next weekend. Maybe catch up with Eric on the phone (demand his presence). You and I can catch up on others things during brunch. It'll be nice to talk. Hoping that your back and foot can carry the rest of you up to Garden St so you can inspect my plants. Maybe I'll need to get a 15 minute zipcar from MGH to drive you? HOping that cards were on your side yesterday. Have you finished the book? Have you heard from Cesar? Did you have a good start to May? Is'nt May 1st May day? Isn't there a celebration somewhere? Isn't a pole with ribbons involved?
+
+OK, sounds like there is a lull between the raindrops. Onward and forward. And don't worry. The Primo's sub is the 1st grubhub-style food I've had this week. My wallet is full for 1928.
+
+Too-lazy John
+*** 2024-05-03 Friday
+**** NOTE: left ankle, right back foot tendon. left elbow. ramping cherry juice, vitamins. aspercream :pers:
+*** 2024-05-05 Sunday
+**** NOTE: increase leafy greens in diet. spinach, kale, and Swiss chard :pers:
+**** NOTE: Ginkgo Biloba Alpha GPC and Huperzine A , Rhodiola Rosea    :pers:
+** 2024-W19
+*** 2024-05-06 Monday
+**** NOTE: prednisone: run out may 26, refill june 3. looks like 1 week. how far can I go with an experiment? :pers:
+*** 2024-05-07 Tuesday
+**** NOTE: to Trixi                                                    :comm:
+Refined Tuesday Trixi,
+
+"Tuesday children are connected with refinement, grace, and etiquette. Tuesday's children are associated with honesty and innocence in modern interpretations" -Internet
+
+Hoping that the Gods are treating you well as you enter into Hump-day. I'm taking advantage of your ear as I got through my hard day today. Tuesdays always suck due to major Star Wars project meetings, as well as the Beach Boys meeting. Today was special suck though... last night Eric made a short term funding request as he is going to Foxwoods tomorrow night. Last time I gave him a $100 bill to play for me... well he liked that idea and wondered if there could be a repeat. And my landlord wanted to invade my house with the plumber today, which meant cleaning up. And my ankle has been getting worse. So I'm limping around, trying to clean, and coasting over to FedEx to send Eric cash for gambling. As well as trying to ramp up my task-lead work on Burger King and general work on Star Wars. I didn't want to get out of bed and face all the uncertainties.
+
+Like most things, it worked out one by one. I've committed to going to Urgent Care tomorrow if my foot doesn't get better. Eric's cash is on its way. The invsation date was actually tomorrow, I mis-read it, but cleaned up anyway. Hid my candles as well. And I survived work; got some work done and some planned to be done. I have to say that my mood hour-by-hour goes along with my ankle. I could make an entire life out of opiods.
+
+It was very nice to spend time with you Saturday. My life here is productive but more dull. Trixi is not dull! I was worried about your foot, and still am. I so very much hope you take care of it, do small things with it and don't demand it just work like it's a gas pedal on a car. Your feet have seen you many miles. Please care for them so they will have miles left :-) . Same with back and other aches and pains (I relate to aches and pains).
+
+I've been getting all my anti-inflammatory food (literally just the Mediterranean diet!) from Whole Foods, and purchase a treat/ experiment for myself: Salt Cod. I wonder how it will be? 16th century food, before refrigerators. I'll let you know. The cooking process seems to involve a lot of washing with water..... hmmm.
+
+You marched off Saturday and played cards...  but I don't know how it went. did Diane get the orchard? I'm so very glad you got to see Alessya Friday night. I'm glad you decided to hang around on Garden St for a while Saturday, it was nice to have time to chat in a slow, relaxed, cocktail-hazed fashion. I do very much promise to plan out cocktails next time you are here... I've got all these herbs now, I was just behind the times and Garden St was still in a little chaos Saturday. thanks to landlord-preparation, Garden St is already better. And much repotting done Sunday. Ignored other things, but the plants got attention.
+
+Eric seems to be going out every night this week; I keep getting drink photos :-) . Last hurrah at Assumption. It's going to be a slow shock for him afterward, well, at least after the trip to El Paso. I did suggest he try to find a good steak.
+
+Let me know any Everett St or Airport news whenever you'd like Trixi. Thanks for letting me blab to you (asking forgiveness rather than permission).
+
+Gimpy John
+**** NOTE: boston "tech scene". how to become more involved? increase exposure? increase value? with increasing age? against the grain :work:
+**** NOTE: how to respond to dollar devaluing? debt crisis? what's the play? :fina:
+*** 2024-05-08 Wednesday
+**** NOTE: headache this am. melatonin? maybe cut out 3am melatonin?   :pers:
+**** NOTE: 9FPY3M9JAP5H                                                :fina:
+** 2024-W20
+*** 2024-05-14 Tuesday
+**** NOTE: https://hackspirit.com/things-people-with-incredible-self-discipline-do-differently-to-others/ :pers:
+**** NOTE: https://www.nytimes.com/2021/05/26/magazine/productivity-self-mesmerism.html :pers:
+*** 2024-05-15 Wednesday
+**** NOTE: weird night doom-scrolling, then weird dream this morning. Still 0900 up :pers:
+Last night, reading about people struggling to get jobs, to pay down debt, to get ahead. A lot of anger.
+what a weird dream this morning. 7:30 dream till 8am. Trying to find my way to my office naked. Draper is huge. I ended up somewhere near Boston Sand and Gravel??? Naked. Rough people. Should have just woken.
+**** NOTE: to trixi                                                    :comm:
+To the only person I know in Boston,
+
+Trixi, I hope you've managed to get through humpday with some grace. I know for you cards are tonight. I just got back to Garden St from Cambridge; a super-locked-room meeting on Burger King. I've learned yet another task manager software, Jira. How many can there be? Folk have been using a wiki to capture actions so they are just random actions with no organization. Jira has major and minor milestones, and tasks assigned to those milestones. So a milestone is percent complete based on how many tasks in the milestone are complete. Simple but they probably pay $500/ head to use this software. It's part of a billion $$ task manager industry, which all could be done on blank playing cards! But who would use blank playing cards in the 21st century?
+
+I need to plan the 2nd half of the week, so I'm taking a short break with coffee in the wingback chair. The plants are growing in a staggering fashion. Ordering more trellis's before they just all crawl across the floor. Even the baby parsley in the little starter pots are blowing up. I hope everyone is doing well on Everett St. Hope Phil hasn't taken over yet. I did get a little ornament to put with my plants in the window, Two for one deal so one for you too. I'll have to get it over there, or you will.
+
+Health complaint wise, my ankle has improved slowly. I haven't pushed it but it's gone from being painful sleeping at night to OK if I wear my hiking boots (not to bed though!). All the usual aches and pains which got pushed to the background of course have made their announcement now the the ankle is not screaming. But, every day above ground is a good day...
+
+I've felt more organized this week with tasks at work on various bits of projects. That probably won't last but I sort of know what I'm doing when I wake up in the morning. I'm trying to limit the number of actual things I can do in a day to reduce anxiety. Just pushing some things out. I don't know if the spring has lightened my mood a little. But for the moment between Star Wars and Burger King, I feel some sort of control. Maybe also being on the other side of Eric's graduation reduces stress a little. Eric is enjoying El Paso. I still don't know what he is actually doing there... the actual purpose of his trip. He just bounces along. He got on the bus to get to the airplane, and he didn't know if it was going to Worcester or Boston. He texted when he drove into Boston and said "looks the like airplane msut be taking off from Boston". That's the way to live.
+
+I realize how much the Air Force helped me get a leg up... I doom scrolled a little last night regarding kids getting jobs out of college. Trying to launch. The AF helped launch me so much. There were four years where I just rode along, saved some money, took some classes, saw some Cathedrals. None of the stress the kids have getting out of college and trying to launch. I had four years to become independent operating in such a protected environment, withe the AF as my nursemaid. I was thinking of you searching for a retirement job. I still need to get to figuring out if there's any help I can give, as it would help me as well understanding the game at this point. But none of my doom-scrolling helps me or you.
+
+Adam is getting back to Princeton tomorrow by Amy. I'll be getting Eric back on the 21st; his plane will land late on the 20th. Delta by the way! He figured that out when he saw the name on the plane :-). Amy found a house so if all the moving parts work out, they will all be in a house near Quinsigamond Community College in Worcester by the end of June. Sort of made my jealous for a moment that Amy is putting houses on the Monopoly Board while I'm just growing plants in an apartment window. But that jealousy passed pretty quickly.
+
+The woman in the 2nd floor got a boyfriend, so there's a lot more movement on the stairs. Lots of coming and going with lively conversation. And Vilna Shul construction has been pretty noisy. I guess this is spring on Garden St. I imagine there's more movement, people hanging out everywhere on Everett since the weather has climbed above 60 degrees. And more time to sip cocktails on the deck. Good luck tonight with cards! I hope you can psych them out. Poker is a mind game! Let me know how it goes. Stay between the raindrops tomorrow...
+
+Limping Toward Success John
+*** 2024-05-18 Saturday
+**** NOTE: KLR650 "purchase" today. Need next steps. Biggest: another reason to build physical; anamaya. pushups, pullups. groin. :adven:
+good to get out and do this. It'll give me more reason to be out every day. Not to sit on Garden St. Need to put miles, see people. get procedures. methods. common; everyday. normal. plan time away. short stops.
+** 2024-W21
+*** 2024-05-20 Monday
+**** NOTE: eric home from assumption for the last time. Parrot Pizza w/ Adam and Amy. Discussion about house. $800k? :comm:
+**** NOTE: planned safety subsystem review and sent proposal. Radio static. No one cares? Already done? No care about software. :work:
+short term focus. ICDs, safety doc/ design/ flowdown, software handoff to Aamir.
+*** 2024-05-24 Friday
+**** NOTE: who to see?                                                 :comm:
+pam?
+David?
+Mary?
+Adam and Eric?
+Josie and Art
+Plona: Robin and brother
+jackie and dick/ mary and lou
+mike and jen
+** 2024-W22
+*** 2024-05-29 Wednesday
+**** NOTE:                                                             :pers:
+**** NOTE: trixi trixi                                                 :comm:
+Timey-Whimy-Trixi, (do you get the Doctor Who referene?)
+
+Fingers crossed for you tonight. I'm glad either way you'll be with friends. Does the club get hot in the summer? Do they cook in the summer like they freeze in the winter?
+
+I walked by an open restaurant kitchen door last night... to me all kitchen door exits have the same aroma: Abdow's Big Boy where I served time as a dishwasher. That restaurant back door aroma was so well penetrated in my memory that it immediately came up, miles away and years awy. So weird.
+
+It definitely is the week of weeks. Trying to support one person's software effort toward a design review on Monday, pretending like I'm leading a team in safety systems for Star Wars, which has it's design review a week from next Monday, and pretending to lead part of the Burger King project. it's so easy to get caught up in my own tasks. I realize that we choose our priorities by which things we do 1st in the day. I'm working to put people planning 1st, then technical work. Folk need to hear from you 1st thing, not last thing or never (last thing always becomes "never").
+
+I know this also for exercise. I just cannot push on my body's gas pedal and expect it to operate like 10 years ago. It's so easy to get up and start to solve work problems (or watch youtube), but we show what we prioritize by which thing we do 1st. I so much wish my body would just uperate! I want a fix-or-replace body warranty!
+
+Speaking of which, what's up with your knee? it's tragic that that little toy had anything to do with your putting your body out of whack. You should have thrown it and saved yourself!!! It sounds like a tragi-comedy. And I need to get over and debug the toy. There you do have a fix-or-replace warranty Trixi. But let me know about the knee. And you are not a body-complainer. If I didn't want to hear I wouldn't ask.
+
+I'm glad you are considering the "sunny-side-up" philosophy. Not for eggs ("how hard can you make them?"). But for perspective. Not easy for me... I told you about my Palo Alto yoga teacher who I'd go to the class for just to get a hug at the end. She radiated such peace. Fuck! How do they do that??? But anger and frustration just sucks the energy out of us. I agree. Look for a job, and still seek peace. As you would say, "A AND B please". Much support from me for that effort.
+
+I'm sleeping early tonight. It takes hours to settle down when I work late. It was OK as I was working to get over a threshold. But not good for John-body. Not good for the heart chakra :-)  . Much work to do tomorrow (and people planning). Big Friday morning, then Friday afternoon at AAA pleading to get them to transfer my license plate to the KLR. I haven't yet gotten to the weekend yet. But I'd very much enjoy seeing Phil, your other plants, maybe try to make the cocktail for which we burn rosemary? If I remember I can make up some rosemary simple syrup. And debug your not-so-whirly toy.
+
+OK, now to shower and sleep. I am so very sleepy. Like I've had sleepy-Time tea.
+
+Let me know your news;
+
+
+Clock-spring-wound-down-John
+*** 2024-06-01 Saturday
+**** NOTE: thunderball                                                 :pers:
+Harwo wHawo mjt 2024
+** 2024-05 May
+*** 2024-05-11 Saturday
+**** DONE [#A] change tiaa married status in all work documents using divorce decree, see notes
+CLOSED: [2024-05-11 Sat 10:43]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-06-01 Sat 15:52
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Finance/finance to do
+:ARCHIVE_CATEGORY: FINA
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-05-11 Sat 10:43]
+:END:
+Your recently submitted request number C3V 0R6 1JT for RETIREMENT PLAN FOR DRAPER EMPLOYEES 102214 has been declined because of the following reason:
+Marital status has been updated and you are ineligible to take this distribution. Resubmission with a written spousal waiver is required
+To submit a new request, please go to your Start a loan/withdrawal Page under the Actions.
+
+If you have any questions, please contact us at 800 842-2252 and reference the request number above. Consultants are available weekdays from 8 a.m. to 10 p.m. (ET).
+** 2024-06 June
+*** 2024-06-01 Saturday
+**** DONE [#A] WAIT  call TIAA about divorce
+CLOSED: [2024-06-01 Sat 16:07]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-06-01 Sat 15:52
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Finance/finance to do
+:ARCHIVE_CATEGORY: FINA
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-01 Sat 16:07]
+:END:
+
+**** DONE [#A] WAIT  send divorce note to work
+CLOSED: [2024-06-01 Sat 16:07]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-06-01 Sat 15:52
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Finance/finance to do
+:ARCHIVE_CATEGORY: FINA
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-01 Sat 16:07]
+:END:
+
+**** DONE [#D] WAIT  get personal loan
+CLOSED: [2024-06-01 Sat 16:08]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-06-01 Sat 15:52
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Finance/finance to do
+:ARCHIVE_CATEGORY: FINA
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-01 Sat 16:08]
+- State "DONE"       from "WAIT"       [2024-04-20 Sat 11:45]
+:END:
+discover: 40k, 84 months, 25% rate, $1000/ month
+sofi:     won't lend to me
+upgrade:  is stuck on a checking acct
+wells:    must be a member
+bestegg:  already have an application?
+citi:     won't lend to me
+upstart:  37,000, orig fee 4300. so only 33,364. 24% apr for 5 years
+usbank:   not in this area
+**** DONE [#F] get amy off of medical benefits.
+CLOSED: [2024-06-01 Sat 16:08]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-06-01 Sat 15:53
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Finance/finance to do
+:ARCHIVE_CATEGORY: FINA
+:ARCHIVE_TODO: TODO
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-01 Sat 16:08]
+:END:
+
+**** DONE finish Adam's FAFSA form
+CLOSED: [2024-06-01 Sat 15:53]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-06-01 Sat 15:53
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Finance/finance to do
+:ARCHIVE_CATEGORY: FINA
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-01 Sat 15:53]
+:END:
+
+*** 2024-06-06 Thursday
+**** DONE [#A] get title for guzzi  :adventure:  [2024-05-19 Sun]
+CLOSED: [2024-06-06 Thu 04:30]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-06-16 Sun 10:23
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Adventure
+:ARCHIVE_CATEGORY: Adventure
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-06 Thu 04:30]
+:END:
+
+**** DONE [#A] change insurance to klr :adventure:  [2024-05-18 Sat]
+CLOSED: [2024-06-06 Thu 04:30]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-06-16 Sun 10:23
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Adventure
+:ARCHIVE_CATEGORY: Adventure
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-06 Thu 04:30]
+:END:
+
+
+*** 2024-06-09 Sunday
+**** DONE [#A] purchase two radiometers; one for trixi
+CLOSED: [2024-06-09 Sun 11:23]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-06-09 Sun 13:52
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Stewardship/new stuff
+:ARCHIVE_CATEGORY: STEW
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-09 Sun 11:23]
+:END:
+
+**** DONE [#A] purchase another suncatcher, get screws for window frames
+CLOSED: [2024-06-09 Sun 11:24]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-06-09 Sun 13:52
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Stewardship/new stuff
+:ARCHIVE_CATEGORY: STEW
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-09 Sun 11:24]
+:END:
+
+**** DONE [#A] purchase motorcycle
+CLOSED: [2024-06-09 Sun 11:24]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-06-09 Sun 13:52
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Stewardship/new stuff
+:ARCHIVE_CATEGORY: STEW
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-09 Sun 11:24]
+:END:
+2022 klr650 nothing     $5790 neps        https://www.newenglandpowersports.com/inventory/display/new/2022/Kawasaki/KLR/ML5KLEG14NDA14721/
+2022 klr650 travelerabs $6400 auburn      https://www.motorsportsint.com/new-models/2022-kawasaki-klr650-traveler-abs-auburn-ma-01501-11386073i
+2022 klr650 nothing     $6700 Lunenburg   https://www.newenglandpowersports.com/inventory/display/new/2022/Kawasaki/KLR/ML5KLEG17NDA09724/
+2023 klr650 traveler    $6600 auburn      https://www.motorsportsint.com/new-models/2023-kawasaki-klr650-auburn-ma-01501-11776518i
+2023 klr650 adventure   $7000 arlington   https://www.newenglandpowersports.com/inventory/new/Kawasaki/KLR-650/
+2023 CB500X nothing     $7300 northampton https://powersports.honda.com/search-inventory/contact-dealer?segment=motorcycle&category=adventure&family=nx500&zip=02116&milesradius=150&modelid=CB500XAP&color=GY157&dealer=106509&vinstatus=INSTOCK
+**** DONE [#A] new turtleneck
+CLOSED: [2024-06-09 Sun 11:26]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-06-09 Sun 13:52
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Stewardship/new stuff
+:ARCHIVE_CATEGORY: STEW
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-09 Sun 11:26]
+:END:
+
+**** DONE [#A] klr windshield kit
+CLOSED: [2024-06-09 Sun 13:52]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-06-09 Sun 13:52
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Stewardship/new stuff
+:ARCHIVE_CATEGORY: STEW
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-09 Sun 13:52]
+:END:
+
+*** 2024-06-16 Sunday
+**** DONE pick up carbonara supplie                                   :ADVEN:
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-06-16 Sun 10:24
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Adventure
+:ARCHIVE_CATEGORY: Adventure
+:ARCHIVE_TODO: DONE
+:END:
+**** DONE [#C] get weights/ rack from princeton                        :STEW:
+CLOSED: [2024-06-16 Sun 10:31]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-06-16 Sun 10:31
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Stewardship
+:ARCHIVE_CATEGORY: STEW
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-16 Sun 10:31]
+:END:
+*** 2024-06-17 Monday
+**** DONE [#A] trixi back screen door
+CLOSED: [2024-06-17 Mon 20:04]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-07-04 Thu 21:29
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Stewardship/STEW ACTIONS
+:ARCHIVE_CATEGORY: STEW ACT
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-17 Mon 20:04]
+:END:
+
+**** DONE [#A] motorcycle boots
+CLOSED: [2024-06-17 Mon 20:04]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-07-04 Thu 21:29
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Stewardship/STEW ACTIONS
+:ARCHIVE_CATEGORY: STEW ACT
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-17 Mon 20:04]
+:END:
+**** DONE [#A] Call Jeff
+CLOSED: [2024-06-17 Mon 20:06]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 14:02
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: community/actions
+:ARCHIVE_CATEGORY: COMM ACT
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-17 Mon 20:06]
+:END:
+**** DONE [#A] change deposit acct to 100% chase through ADP. call 855-547-8508 mon-fri 8am - 830pm
+CLOSED: [2024-06-17 Mon 20:03]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 14:04
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: finance/actions
+:ARCHIVE_CATEGORY: FINA ACT
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-17 Mon 20:03]
+:END:
+**** DONE [#A] motorcycle boots
+CLOSED: [2024-06-17 Mon 20:04]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 18:08
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: stewardship/actions
+:ARCHIVE_CATEGORY: STEW ACT
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-17 Mon 20:04]
+:END:
+**** DONE [#A] motorcycle boots
+CLOSED: [2024-06-17 Mon 20:04]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 18:08
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: stewardship/BUY STUFF
+:ARCHIVE_CATEGORY: BUY STUFF
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-17 Mon 20:04]
+:END:
+**** DONE [#A] trixi back screen door
+CLOSED: [2024-06-17 Mon 20:04]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 18:09
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: stewardship/actions
+:ARCHIVE_CATEGORY: STEW ACT
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-17 Mon 20:04]
+:END:
+
+*** 2024-06-18 Tuesday
+**** DONE [#A] walking shoes
+CLOSED: [2024-06-18 Tue 20:06]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 18:08
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: stewardship/BUY STUFF
+:ARCHIVE_CATEGORY: BUY STUFF
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-18 Tue 20:06]
+:END:
+
+*** 2024-06-25 Tuesday
+**** DONE [#A] get back money clip
+CLOSED: [2024-06-25 Tue 22:38]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-07-04 Thu 21:29
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Stewardship/STEW ACTIONS
+:ARCHIVE_CATEGORY: STEW ACT
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-25 Tue 22:38]
+:END:
+**** DONE [#A] get back money clip
+CLOSED: [2024-06-25 Tue 22:38]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 18:08
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: stewardship/actions
+:ARCHIVE_CATEGORY: STEW ACT
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-25 Tue 22:38]
+:END:
+
+*** 2024-06-30 Sunday
+**** DONE [#A] mary retirement party
+CLOSED: [2024-06-30 Sun 15:53] SCHEDULED: <2024-06-29 Sat>
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 14:02
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: community/actions
+:ARCHIVE_CATEGORY: COMM ACT
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-06-30 Sun 15:53]
+:END:
+
+** 2024-W23
+*** 2024-06-05 Wednesday
+**** NOTE:  trixi                                                      :comm:
+Card Trixi,
+
+Hoping that all went well tonight, that you had fun and maybe were lucky. Hoping that the atmosphere wasn't disturbed by anyone unwashed.
+
+I'll sleep soon. Day's have been getting stacked with meetings; I started at 8:30am today and meetings didn't stop until 16:30. Though today was the worst day.
+
+The software meeting went bumpy, though I have to say that the software guy did speak to slides I made for him with great authority :-) . The other systems guy and I looked around to find someone to "consult" with the software guy and teach him how to design embedded computer systems, i.e. the kind of computer in your dishwasher or washing machine. Hoping that will spur on the "software" work. The almost daily meetings I've been holding with the safety team have continued to be fruitful and reveal aspects of design which haven't been yet uncovered. No on has complained. I have a huge amount of information to integraged into our systems model in the next few days. Working with the beach boys has also been fun. I've trying to enforce rigor in our meetings: completed homework for next meeting. Agenda for next meeting. Expected outcomes. These meetings are so non-productive. I threatened to go back to Frank Sinatra jokes is we are not all better prepared.
+
+I need to keep reminiding myself that it's all just dust in the wind. I won't know these folk in five years; possibly not in one year. They are not my world. I'm helping them with a framework for them to build on. Teach a man to fish....
+
+I'm parked behind a state trooper on Phlip's St, so my bike is probably OK. Not sure how I'll get to Princeton on Saturday to bring Eric his modern pasty drunk strawberry shortcake. I need to order it after typing this out. Lots of walking around on Garden St; there was a lot of June 1st moving in. Lots of motion this past weekend. I think it's going to be a busy weekend this weekend. Working late on Friday, need to bake present arrangements Friday night, pick up the cake at Modern Pasty and get out there. Don't know if I'll attempt to visit anyone else. Also depends on the state of my cold. I slept from the moment I stopped work last night until the moment I woke up for my 1st meeting. Incredibly wiped out. Maybe slightly better tonight. But still ready for sleep.
+
+The plants I started on Sunday... some of the sprouts are already coming up! Very fast. I started trimming some back. We will see how that works. I think I might give the rosemany a blast of desert sunlight from my bedroom tomorrow. I do was it to feel the hot, dry climate of Colorado for a little while.
+
+Thanks for your mail! I'm glad that Nikki is back. How does she seem? Did she lose a step?
+
+Sorry to hear about G2 losing a minor. That is bad press. Hopefully she recovers. Hopefully you stay far lee-ward of the stink of it.
+
+Sorry that your link up w Cesar won't ahppend as planned. Maybe soon though! Even if Dale gets into the mix.
+
+Sorry about Noualla being a pain in the ass. you did say she has some good organizational capability. I hope there's a training program she is willing to undertake which will solve this for her. Or at least creaete a different perspective. Depends on whether she's willing to learn or not.
+
+It does seem like a recipe for doing busincess would not be hard to communicate, with off ramps for unexpectived tests against the system. That she could be trained. If she picks it up, great! If she doesn't pick it up, or fights it, then poof! You will have done all possible for her.
+
+I've go to get to sleep before I end up sleeping on the floor. The starter sprouts are coming up very quickly. What is it, their 4th day? And I purhased a sage plant which looks so much like it wanted to be planted, full grown, strugglig to get out of his little starter pot. I'll see if I can get hom a brother to live with in an eight in pot.
+
+Sleep of now.... feel free to write more....
+
+Spacey John
+*** 2024-06-06 Thursday
+**** NOTE: presents for eric                                           :comm:
+card w/ money
+beacon hill chocolates
+gift card.... where? amazon? not sure why I wouldn't just give him money
+small lego funny thing. from toy store. target?
+plan w/ mary chuck, josie and art.
+combs for beard trimmer
+trea tree shampoo, conditioner
+a plan for vacation. where? what would be exciting?
+would adam let eric see his lab?
+computer supplies?
+eric plan to hike later this summer or this fall.
+possible amtrak to ny?
+or train to cape cod
+*** 2024-06-09 Sunday
+**** NOTE: trixi                                                       :comm:
+thoughts over a bloody mary
+
+The motorcycle ride yesterday was fruitful. It helped me to think of things I need to have packed to throw on every time: spare eyeglasses, a med kit (is yours in your car???), towel or paper towel, spare bungie cords, etc. Wait... that sounds like a list! Also I need to raise the windshield a little for long rides (there's a kit for that, like everything else). Eric sent me a picture of a very elegant Yamaha cruiser. I had to admit my KLR650 is a blunt instrument. Hey, more ready for the apocolyse than that sexy cruiser though!
+
+Oh yes, every time I ride more than 5 miles I use one of the turtlenecks. I'm sure that wasn't your intention, but they are just perfect.
+
+I'm a little scared of the plan I made with Eric. He's going to find out that I'm an old man and cannot keep up. He's thinking about New York night life. What have I done?
+
+Looks like the weather will be good for walking for you this week. How is the body holding up with walking? Does it feel good?
+
+I'm very glad you got with Wildana. And Cesar earlier. I hope you had a graceful time with Wildana. One nice thing about getting away from the airport would be that your airport friends can just be friends. Or at least the best of them. Speaking of friends, when is Mark going to fly with you in a seaplane to NYC? We do have to be relaxed and non-judgemental with our friends (at least our real friends). But ideally they are non-judgemental back. I remember how when I spoke to Jeff about the divorce, he held back a little, not wanting to be judgemental. But fuck, why not be on my side??? Admit I was the greatest, that Amy would pay for her uncouth behavior, the kids would side with me??? What are friends for???
+
+Working to prepare so that the week won't be horrible but graceful. So much needs to come in for a landing so I can take a break next week with Eric. At the Worcester Marriott probably. I hope your week will be graceful. I know how challenging it is, but your brain has seemed to find the correct response :-) . I wish that it can reduce tension by letting some of it go (the fucks, I mean). At least temporarily.
+
+Wow, how am I going to do any work after a Bloody Mary? My mind is settling into that relaxed don't give two fucks mode. And I feel like I need to get some Dubonnet just out of respect. Holy cow! After looking at their cocktail menu you sent, Burro's loves infusing things!
+
+Day 77
+
+
+using your turtlenecks
+dumped motorcycle, need exericse, thanks to adam
+taking eric to NR, fear, need exercnse!
+listening to sunset jazz. nina etc.
+plants relocated to bedroom
+klr needs to be located to garage
+** 2024-W24
+*** 2024-06-16 Sunday
+**** NOTE: plan for today                                              :pers:
+1000 exercise
+1100 food
+1200 bed
+1300 klr
+1400 finance/ motorcycle
+1500 trixi: bring food
+* 2024 Q3
+** 2024-W29
+*** 2024-07-15 Monday
+**** NOTE: training for rsisis                                         :pers:
+tyring to integrate thoughts into a amethod
+getting to normal
+training for crisis
+fixing my escpae projeblem. lifetime
+actualy taking actions on bulding a new norrmal. not expecting my brain to help.
+getting help
+getting physical help
+focusing on this moment. not looking back, not forward. outcome independent.
+practingg outcome independence.
+training for crisis by creating training situations. practing for worst case scenarios. we will all die.
+i cannot help wihout capacity. training for crisis is building capacity.
+meditation is traiiing. quiet mind can help. centered.
+my mind is scattered. jumps from place to place
+my mind imagines great things. over-active imagination. sees heriism. reason i need to stay in prsent. these are just clouds.
+it's what I do this hour.
+writing is helpful. helpful to solve problems.
+normal days should have joy. plan for joy. plan for a good day. imagine beforhenad. with joy inserted. normal.
+imagingin how great things can be I get cocky. doesn't help mornal. doesn't help actions.
+talk to someone. see how bad things can get. maile piled up. old boxes. floors dirty. wouldn't want someone inspecting.
+**** NOTE: tales for teraphist: i watched youtube instead of helping my aunt's family.
+**** NOTE: don't get caught up. don't be so fast to try to fix other people's problems :pers:
+** 2024-W32
+*** 2024-08-09 Friday
+**** NOTE: fitness training                                            :pers:
+https://www.fitnessandfuelboston.com/programs
+https://www.newschoolfit.com
+https://www.beaconhillathleticclubs.com/fitness-programs/personal-training
+https://fitnesstogether.com/cambridge
+** 2024-W33
+*** 2024-08-18 Sunday
+**** NOTE: light bulbs for plants                                      :stew:
+lifx A19 white: 650 lumens
+lifx color A19
+** 2024-W34
+*** 2024-08-19 Monday
+**** NOTE: terracota pots                                              :comm:
+Triple Venti squared Trixi,
+
+I got through the monday city inspector inspection. Definitely fighting a delaying action on actually progressing at work. I've figured out potting soils for palm like plants, I've started the chili, I'm working on plane tickets, I've been practicing the strength training exercises from Gym Guy for Wednesday. Pretty much anything that doesn't relate to work. There is work, I'm just parking it. Got to un-park it. After I saute the ground beef for the chili.
+
+Look like Saturday I'll be headed to central MA for a breakfast set up by my Aunt Jackie. I'll have to figure out how to also see Eric.
+
+I've delayed work so much that I've figured out light conditions across the house, and ordered standard socket bulbs meant for all-spectrum lighting for plants. I've figured that my present lighting is about 5 times too low. I can set up a plant light bulb in my couch lamp, and move it to shine on the shelf which presently holds my projector so at least some plants will have almost full light which I can automate. Interesting that the radiometers start to spin at almost exactly the minimum light for plants. Almost like the radiometers were designed for that purpose.
+
+OK, now it's absolutely obvious how desparate I've been to delay work. I'd better get back to it now. Even writing this mail is another aspect of delay.
+
+Glad to hear the play went well. I'll expect to hear more details. Also if you have Friday Aug 30th nightime available I'd like to take that slot on your dance card. Let me know.
+
+ - Procrastinating x 10 John
+*** 2024-08-20 Tuesday
+**** NOTE: eric trip plan                                              :comm:
+ETA WOR SST 08:00
+ETA WOR SST 08:30
+ETA WOR SST 08:45
+ETA WOR SST 09:49
+ETA WOR SST 10:43
+ETA WOR SST 11:38
+ETA WOR SST 12:30
+ETA WOR SST 13:38
+**** DONE [#A] terracotta pot, sand, stones, soil
+CLOSED: [2024-08-20 Tue 20:38] SCHEDULED: <2024-08-19 Mon 14:00>
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 18:08
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: stewardship/actions
+:ARCHIVE_CATEGORY: STEW ACT
+:ARCHIVE_TODO: DONE
+:END:
+- State "DONE"       from "TODO"       [2024-08-20 Tue 20:38]
+
+*** 2024-08-21 Wednesday
+**** NOTE: gym training                                                :pers:
+good workout today. Feels so good to actually use muscles. pulls me to want to do better. Also good focus on shoulder. Things I need to fix and well as things I wish to improve.
+
+cat/ dog
+inchworm
+plank, 45 seconds
+kettle deadlift
+bench press
+carries
+step ups
+shoulder work.
+
+how to integrate into daily work?
+**** NOTE: thoughts on reaching NORMAL goal, early wake and exercise portion :pers:
+So many other things to do, to think of. Hard to make change.
+Great to have a system of change.
+how to not sleep all the time?
+try half doses of wellbutrin.
+effort: to get up early every morning.
+5678, tried this before, try try again?
+what can I make different?
+follow-through: gym guy. help. accountability. think about work. When I have to show up, I do. How to make that as important personally?
+how to make today better than yesterday?
+focus: think about this every hour. Hawk, Hash, Hive, Hop...
+*** 2024-08-23 Friday
+** 2024-09 September
+*** 2024-09-08 Sunday
+*** 2024-09-09 Monday
+*** 2024-09-10 Tuesday
+**** DONE [#A] RSV/ Flu/ Covid shot
+CLOSED: [2024-09-10 Tue 20:24] SCHEDULED: <2024-09-09 Mon 16:30>
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-10 Tue 20:24
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: personal/actions
+:ARCHIVE_CATEGORY: personal
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-10 Tue 20:24]
+:END:
+*** 2024-09-14 Saturday
+**** DONE [#A] book phil hotel
+CLOSED: [2024-09-14 Sat 15:46]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-16 Mon 09:14
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: community/actions
+:ARCHIVE_CATEGORY: community
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-14 Sat 15:46]
+:END:
+
+*** 2024-09-15 Sunday
+**** DONE fixed credit card.
+CLOSED: [2024-09-15 Sun 22:31]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-15 Sun 22:31
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: finance/actions
+:ARCHIVE_CATEGORY: finance
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-15 Sun 22:31]
+:END:
+
+**** DONE [#A] adam college straighten out
+CLOSED: [2024-09-15 Sun 22:29]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-15 Sun 22:31
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: finance/actions
+:ARCHIVE_CATEGORY: finance
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-15 Sun 22:29]
+:END:
+adam tuition
+adam meal plan
+john andrews
+**** DONE [#A] replant Phil
+CLOSED: [2024-09-15 Sun 22:23]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-15 Sun 22:50
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: stewardship/actions
+:ARCHIVE_CATEGORY: stewardship
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-15 Sun 22:23]
+:END:
+
+**** DONE get face system
+CLOSED: [2024-09-15 Sun 22:52]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-15 Sun 22:52
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: personal/actions
+:ARCHIVE_CATEGORY: personal
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-15 Sun 22:52]
+:END:
+
+*** 2024-09-16 Monday
+**** DONE [#A] fix up test tubes
+CLOSED: [2024-09-16 Mon 09:15]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-16 Mon 21:56
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: stewardship/actions
+:ARCHIVE_CATEGORY: stewardship
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-16 Mon 09:15]
+:END:
+*** 2024-09-29 Sunday
+** 2024-W35
+*** 2024-09-01 Sunday
+** 2024-W36
+*** 2024-09-02 Monday
+**** <2024-01-06 Sat> Eric/ Adam Little Christmas
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-02 Mon 20:15
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Community/Community Events
+:ARCHIVE_CATEGORY: capture
+:END:
+**** <2023-12-10 Sun> trixi to mary's, old mill
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-02 Mon 20:15
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Community/Community Events
+:ARCHIVE_CATEGORY: capture
+:END:
+**** <2023-12-10 Sun> trixi fix bar door,
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-02 Mon 20:15
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Community/Community Events
+:ARCHIVE_CATEGORY: capture
+:END:
+**** <2023-12-13 Wed> Eric comes home
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-02 Mon 20:15
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Community/Community Events
+:ARCHIVE_CATEGORY: capture
+:END:
+**** <2023-12-13 Wed> Adam home from school
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-02 Mon 20:15
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Community/Community Events
+:ARCHIVE_CATEGORY: capture
+:END:
+**** <2024-01-06 Sat> Trixi Little Christmas
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-02 Mon 20:15
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Community/Community Events
+:ARCHIVE_CATEGORY: capture
+:END:
+**** <2024-01-06 Sat> Mary, Josie and Art Little Christmas
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-02 Mon 20:16
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Community/Community Events
+:ARCHIVE_CATEGORY: capture
+:END:
+*** 2024-09-05 Thursday
+*** 2024-09-06 Friday
+**** DONE [#A] motorcycle helmet
+CLOSED: [2024-09-06 Fri 11:39]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 18:08
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: stewardship/BUY STUFF
+:ARCHIVE_CATEGORY: BUY STUFF
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-06 Fri 11:39]
+:END:
+
+**** DONE [#A] computer box for adam; new processor? SUS Z390-E ROG Strix Gaming Intel LGA 1151 ATX Motherboard
+CLOSED: [2024-09-06 Fri 11:40]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 18:08
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: stewardship/BUY STUFF
+:ARCHIVE_CATEGORY: BUY STUFF
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-06 Fri 11:40]
+:END:
+
+**** DONE [#A] purchase storm glass
+CLOSED: [2024-09-06 Fri 11:40]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 18:08
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: stewardship/BUY STUFF
+:ARCHIVE_CATEGORY: BUY STUFF
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-06 Fri 11:40]
+:END:
+
+*** 2024-09-08 Sunday
+**** NOTE: amy rent free in my mind                                    :comm:
+I just realized that until I create a situation with someone, I won't get Amy out of my mind.
+Also realized that Amy has never managed anyone.
+**** NOTE: practice time focus                                         :pers:
+I realize after working with Chris that the practice has to be at a specific time, and last a specific time. That is the essence. I'd love to stretch it through the day, but right now days won't allow it.
+I cannot do the complete routine and hope it'll "fit in" in little slots. I need time.
+In terms of skill, this need to be my #1 skill.
+**** DONE [#A] see jackie/ dick <2024-08-24 Sat 10:00>
+CLOSED: [2024-09-08 Sun 14:02]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 14:02
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: community/actions
+:ARCHIVE_CATEGORY: COMM ACT
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-08 Sun 14:02]
+:END:
+
+**** DONE get rid of excess plant pots
+CLOSED: [2024-09-08 Sun 18:10]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 18:10
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: stewardship/actions
+:ARCHIVE_CATEGORY: STEW ACT
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-08 Sun 18:10]
+:END:
+
+**** DONE mount klr back case
+CLOSED: [2024-09-08 Sun 18:09]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 18:10
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: stewardship/actions
+:ARCHIVE_CATEGORY: STEW ACT
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-08 Sun 18:09]
+:END:
+**** DONE [#A] plan next month finances :finance:    [2024-09-08 Sun]
+CLOSED: [2024-09-08 Sun 22:20]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 22:20
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: finance/actions
+:ARCHIVE_CATEGORY: finance
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-08 Sun 22:20]
+:END:
+
+**** DONE [#A] transfer balance on credit card
+CLOSED: [2024-09-08 Sun 22:21]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 22:21
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: finance/actions
+:ARCHIVE_CATEGORY: finance
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-08 Sun 22:21]
+:END:
+
+** 2024-W37
+*** 2024-09-09 Monday
+**** NOTE: robert pirsig                                               :pers:
+“Mountains should be climbed with as little effort as possible and without desire. The reality of your own nature should determine the speed. If you become restless, speed up. If you become winded, slow down. You climb the mountain in equilibrium between restlessness and exhaustion. Then, when you’re no longer thinking ahead, each footstep isn’t just a means to an end but a unique event in itself.
+This leaf has jagged edges. This rock looks loose. From this place the snow is less visible, even though closer. These are things you should notice anyway. To live only for some future goal is shallow. It’s the sides of the mountain which sustain life, not the top. Here’s where things grow.
+**** NOTE: robert pirsig                                              :adven:
+“In a car you're always in a compartment, and because you're used to it you don't realize that through that car window everything you see is just more TV. You're a passive observer and it is all moving by you boringly in a frame.
+On a cycle the frame is gone. You're completely in contact with it all. You're in the scene, not just watching it anymore, and the sense of presence is overwhelming.”
+― Robert M. Pirsig
+*** 2024-09-11 Wednesday
+**** NOTE: amy                                                         :fina:
+adam tuition
+adam meal plan
+adam loan
+john andrews
+sec clearance
+eric 29, needs 30, length 32?
+* 2024 Q4
+** 2024-10 October
+*** 2024-10-13 Sunday
+**** DONE [#A] exercise 1 hour
+CLOSED: [2024-10-13 Sun 13:06]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-10-13 Sun 13:08
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: personal/actions
+:ARCHIVE_CATEGORY: personal
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-10-13 Sun 13:06]
+:END:
+
+**** DONE [#A] food/ pharmacy. check prednisone, cellcept
+CLOSED: [2024-10-13 Sun 13:05]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-10-13 Sun 13:08
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: personal/actions
+:ARCHIVE_CATEGORY: personal
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-10-13 Sun 13:05]
+:END:
+
+**** DONE [#A] REI trip
+CLOSED: [2024-10-13 Sun 13:05]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-10-13 Sun 13:13
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: stewardship/actions
+:ARCHIVE_CATEGORY: stewardship
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-10-13 Sun 13:05]
+:END:
+
+** 2024-W43
+** 2024-W45
+*** 2024-11-06 Wednesday
+**** NOTE: goals                                                       :pers:
+what are my goals for november?
+do I try to do one great thing? or five smaller things?
+unfortunately work still seems like a challenge. like I cannot have one month to focus on another goal.
+or that is the lesson. That life doesn't get put on hold. We don't get a vacation from life.
+I think what I learned in october is to pace things. I had a good goal in work simulation. But I cannot run into the ground.
+Also that anger was starting to come back.
+Finally that my goal last December was to get back to normal. to get to normal.
+* meetings
+** whopper daily 607-343-510
+SCHEDULED: < 2024-09-03 Tue 09:15 +1d>
+:PROPERTIES:
+:style: habit
+:LAST_REPEAT: [2024-08-23 Fri 04:02]
+:END:
+- State "DONE"       from "TODO"       [2024-08-23 Fri 04:02]
+- State "DONE"       from "TODO"       [2024-08-23 Fri 03:59]
+- State "DONE"       from "TODO"       [2024-08-21 Wed 17:17]
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-08-19 Mon 12:33]
+- State "DONE"       from "WAIT"       [2024-08-12 Mon 21:07]
+- State "DONE"       from "WAIT"       [2024-08-07 Wed 22:51]
+- State "DONE"       from "WAIT"       [2024-08-07 Wed 12:42]
+- State "DONE"       from "WAIT"       [2024-08-07 Wed 12:42]
+:END:
+** TODO [#F] sigint 356793 365
+* work
+:PROPERTIES:
+:CATEGORY: work
+:END:
+** actions
+:PROPERTIES:
+:ORDERED: t
+:END:
+*** TODO [#F] cut down on types of work, target one or two level changing focus areas :work:       [2024-09-08 Sun]
+*** TODO plan folks i'm going to touch base with every day. link them to others. have them follow me around.
+** habits
+* clock table
+#+BEGIN: clocktable :maxlevel 4 :emphasize nil :scope file
+#+CAPTION: Clock summary at [2024-01-28 Sun 16:05]
+| Headline                                    |   Time |      |      |
+|---------------------------------------------+--------+------+------|
+| *Total time*                                | *7:12* |      |      |
+|---------------------------------------------+--------+------+------|
+| finance     [2/7]                           |   1:57 |      |      |
+| \_  get cash [1/6]                          |        | 0:27 |      |
+| \_    change tiaa beneficiaries so I can... |        |      | 0:27 |
+| \_  change beneficaries to TIAA account     |        | 0:45 |      |
+| \_  Sign and send doc to car Insurance      |        | 0:45 |      |
+| community   [4/11]                          |   5:15 |      |      |
+| \_  eric driving                            |        | 3:00 |      |
+| \_  adam visit before going to UMASS        |        | 2:15 |      |
+#+END:
+* Goal Metrics
+** GRAPH
+:PROPERTIES:
+  :COLUMNS:  %20ITEM %5WW36 %5WW37 %5WW38 %5WW39 %5WW40 %5WW41 %5WW42 %5WW43
+  :END:
+*** Mon Start
+:PROPERTIES:
+:WW40:     10-02
+:WW39:     09-25
+:WW38:     09-18
+:WW37:     09-11
+:WW36:     09-04
+:WW41:     10-9
+:WW42:     10-16
+:WW43:     10-23
+:END:
+*** cals
+:PROPERTIES:
+:WW39:     416
+:WW38:     380
+:WW37:     359
+:WW36:     326
+:WW40:     472
+:WW41:     486
+:WW43:     315
+:WW42:     269
+:END:
+*** weight
+:PROPERTIES:
+:WW39:     76.0
+:WW38:     76.8
+:WW37:     77.4
+:WW36:     78.7
+:WW40:     76.6
+:WW41:     76.2
+:WW42:     76.1
+:WW43:     76.2
+:END:
+*** water
+:PROPERTIES:
+:WW39:     1500
+:WW38:     1200
+:WW37:     1000
+:WW36:     n/c
+:WW40:     1900
+:WW41:     2000
+:WW43:     2500
+:WW42:     1600
+:END:
+*** bed
+:PROPERTIES:
+:WW39:     23.7
+:WW40:     22.35
+:WW41:     22.5
+:WW42:     21.7
+:WW43:     23.2
+:END:
+*** wake
+:PROPERTIES:
+:WW39:     9.5
+:WW40:     8.8
+:WW41:     8.2
+:WW42:     8.2
+:WW43:     8.3
+:END:
+*** time slept
+:PROPERTIES:
+:WW39:     10.2
+:WW40:     9.4
+:WW41:     9.9
+:WW42:     9.2
+:END:
+*** zoloft mg/day
+:PROPERTIES:
+:WW39:     100
+:WW38:     100
+:WW37:     90
+:WW36:     80
+:WW40:     100
+:WW41:     100
+:WW42:     92
+:END:
+*** Pushing
+:PROPERTIES:
+:WW42:     180
+:END:
+**** military press
+:PROPERTIES:
+:WW42:     75
+:END:
+**** squats
+:PROPERTIES:
+:WW42:     100
+:END:
+**** pushups
+:PROPERTIES:
+:WW42:     5
+:END:
+*** Pulling
+**** Rows
+***
+*** meditation
+*** yoga
+:PROPERTIES:
+:WW42:     4.4
+:WW43:     4.4
+:END:
+*** Deliveries
+:PROPERTIES:
+:WW39:     1.4
+:WW38:     1.2
+:WW40:     5
+:WW43:     4.4
+:WW42:     3.2
+:WW41:     4.1
+:END:
+*** Control
+**** No vitamin, med diet.
+**** 5am wake, exercise, great start.
+**** goals, plans, projects, tasks, finished. no panic.
+**** projects, tasks. engagements.
+*** Energy
+*** Long Arms
+*** [#A] 2022/ 2023 goal review                                       :GOALS:
+SCHEDULED: [2022-12-29 Thu 14:00]
+:LOGBOOK:
+- State "DONE"       from "SOMEDAY"    [2023-01-03 Tue 21:27]
+- State "DONE"       from "WAITING"    [2023-01-03 Tue 21:27]
+:END:
+ [2022-12-26 Mon]
+** CAPTURED
+*** winds against us                                                  :GOALS:
+ [2023-01-04 Wed]
+*** spirit; escape, wanting to exit the arena
+*** physical; health, tired.
+*** friends: too much work, not time, no energy
+*** finance: I did my job. It failed anyway. economy is running away from me.
+*** work, no more running. tired of running. never doing enough. never finishing.
+*** diminished adventure. just tired.
+*** momment of peace, watching Valerian. Thinking Brad Pitt movie.    :GOALS:
+ [2023-01-05 Thu]
+*** [#E] thinking control, energy, long arms. but control 1st. that is what was missed last year :GOALS:
+ [2023-01-05 Thu]
+*** control today:                                                    :GOALS:
+ [2023-01-09 Mon]
+*** week's vacation. for me only. control, energy. retreat?           :GOALS:
+ [2023-01-09 Mon]
+*** 2nd level of foundation: actions                                  :GOALS:
+ [2023-11-20 Mon]
+ my actions are all I own
+ system for growth
+ tom cruise, samurai.
+ normal, even boring.
+* Eric Driving 2: with professional                                    :PROJ:
+:PROPERTIES:
+:CATEGORY: DRIVE
+:END:
+** Checklist for Eric: cones, stickers, water, turning practice, 3 or turn etc
+[2023-08-03 Thu 16:36]
+** DONE [#A] contact CMSC. info@centralmasafety.org, 508-835-2333
+CLOSED: [2023-08-24 Thu 10:20]
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2023-08-24 Thu 10:20]
+:END:
+* bus dev      [1/2]                                                   :PROJ:
+:PROPERTIES:
+:CATEGORY: SEC CLR
+:END:
+** DONE [#B] work tasks: training, change of status et al.
+CLOSED: [2025-01-28 Tue 18:41]
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-01-28 Tue 18:41]
+:END:
+
+** TODO [#C] open sentry accounts before I lose them.
+** open up the clear docs task
+* morning full training                                                :PROJ:
+* use vision to help doing what I don't want. physical practice = sex. not just bracing for bad outcomes. :personal:
+ [2023-12-06 Wed]
+***** normal is growing longer arms                                :personal:
+ [2023-12-06 Wed]
+***** org mode deadline vs. habit vs scheduled                     :personal:
+ [2023-12-06 Wed]
+ I like deadlines as they show up at a specific time and are just late if not done.
+ I like scheduled things as I can see my time flow for the day.
+ I like habits because I can shut them off.
+ repeating deadlines and scheduled events show up on long term calendars which makes them unreadable.
+
+ How to have repeated events which I can turn off on monthly or quarterly calendar reviews?
+ how to have habits, deadlines, or scheduled events which all show up in the same time flow for my daily view?
+*
+* [[https://www.businessinsider.com/longevity-supplements-live-longer-precision-medicine-doctor-2024-3][[2024-03-02 Sat 18:21]]]
+Precision medicine doctor's 6 daily supplements to boost longevity
+* [[https://www.google.com/search?q=autotelic&ie=UTF-8&oe=UTF-8&hl=en-us&client=safari#imgrc=_XI1RHtuHAauXM&imgdii=4-z4iUwGT0oZKM][autotelic - Google Search]]
+[2024-04-01 Mon 03:19]
+* [[https://ecams.geico.com/login?msgid=MSG150_8][Online Service Center | GEICO]]
+[2024-04-24 Wed 16:15]
+* [[https://www.nytimes.com/2024/04/25/movies/challengers-review-zendaya-mike-faist-josh-oconnor.html][[2024-04-26 Fri 07:05]]]
+'Challengers' Review: Game, Set, Love Matches
+* [[https://www.forbes.com/sites/timmaurer/2024/04/28/how-to-use-the-bat-success-triangle-to-master-money-and-life/][[2024-04-29 Mon 08:40]]]
+How To Use The BAT Success Triangle To Master Money And Life
+* settings
+#+STARTUP: overview
+#+ARCHIVE: archive/archive.org::datetree/
+#+columns: %40item %scheduled
+#+PROPERTY: Effort_ALL 0 0:10 0:30 1:00 2:00 3:00 4:00 5:00 6:00 7:00
+#+COLUMNS: %40ITEM(Task) %17Effort(Estimated Effort){:} %CLOCKSUM
+* pace watch and other alarms for better wake, pure stay awake.
+ [2024-01-14 Sun]
+* outcome independent: light. don't pick up weight.                :personal:
+ [2023-12-06 Wed]
+* Follow through, raising standards permanently is normal.
+[2024-08-12 Mon 09:41]
+
+* <2021-08-01 Sun> start 1st year on revere st
+* <2022-08-01 Mon> start 2nd year on revere st
+* <2023-08-01 Tue> start 1st year on garden st
+* <2024-08-01 Thu> start 2nd year on Garden ST
+
+* DONE [#A] Do training before I get fired
+CLOSED: [2025-04-23 Wed 07:47]
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-04-23 Wed 07:47]
+:END:
+[2025-04-01 Tue 21:08]
+* Black jeans immediately
+[2025-01-10 Fri 19:08]
+
+* Shooting jackets
+[2025-01-10 Fri 19:08]
+* [[https://www.yourtango.com/self/master-these-skills-achieve-goals-under-year][[2025-01-21 Tue 21:37]]]
+I'm A Physician — If You Can Master These 3 Skills, You'll Achieve All Your Goals In Under A Year
+* [2024-12-29 Sun 00:45]
+
+
+https://youtube.com/shorts/9Fuz8Lwj6rA?si=3jpzGeyGbPKQbbCP
+* [[https://ftwynn.com/posts/my-basb-implementation-in-org-mode-v2023-06/][For the Wynn - My BASB Implementation in Org Mode v2023-06]]
+[2025-02-09 Sun 20:04]
+
+* TODO Reduce friction
+[2025-03-29 Sat 09:05]
+* [2025-04-21 Mon 16:36]
+
+
+https://www.facebook.com/share/v/1VAMrH62ze/?mibextid=wwXIfr
+* [2025-04-21 Mon 10:09]
+
+
+https://www.facebook.com/share/r/16A3FPTdmN/?mibextid=wwXIfr
+* [2025-04-21 Mon 20:46]
+
+
+https://m.facebook.com/story.php?story_fbid=pfbid025p2wnpbAcNURjtmiankGG1S7NVm8B13Un5SSy2FuQGhU1hpUEDx5sTbZ5czstdbjl&id=100064869965098
+* [2025-04-21 Mon 10:11]
+
+
+https://www.facebook.com/share/v/1656x1Zhsg/?mibextid=wwXIfr
+* [2025-04-21 Mon 16:43]
+
+
+https://www.facebook.com/share/18zz4zt7xP/?mibextid=wwXIfr
+* [2025-04-22 Tue 02:50]
+
+
+https://www.facebook.com/share/19g8zMm3w7/?mibextid=wwXIfr
+* [2025-04-21 Mon 16:53]
+
+
+https://www.facebook.com/share/v/16RT9Q4MFJ/?mibextid=wwXIfr
+* [2025-04-21 Mon 10:12]
+
+
+https://www.facebook.com/share/v/1FUDwuYiZV/?mibextid=wwXIfr
+
+* Atomic habits
+James Clear’s Atomic Habits offers a practical framework for building good habits and breaking bad ones through small, incremental changes. The book emphasizes that these tiny adjustments, when consistently applied, can lead to significant personal transformation over time. ￼
+
+⸻
+
+🔑 Core Principles
+	1.	The Power of Tiny Changes
+Clear posits that making 1% improvements daily can compound into remarkable results. While these changes may seem insignificant initially, their cumulative effect is substantial over time.
+	2.	Identity-Based Habits
+Instead of focusing solely on goals, Clear advocates for building habits that align with the person you want to become. For example, rather than aiming to run a marathon, adopt the identity of a runner.
+	3.	Focus on Systems, Not Goals
+Goals set direction, but systems are what drive progress. By optimizing the processes that lead to desired outcomes, success becomes more attainable.
+
+⸻
+
+🔄 The Four Laws of Behavior Change
+
+Clear introduces a four-step model to develop effective habits:
+	1.	Make It Obvious
+Design your environment to provide clear cues for desired habits. For instance, placing a book on your pillow serves as a reminder to read before bed.
+	2.	Make It Attractive
+Pair habits with enjoyable activities to increase their appeal. This technique, known as temptation bundling, might involve listening to your favorite podcast while exercising.
+	3.	Make It Easy
+Reduce friction by starting with habits that require minimal effort. The Two-Minute Rule suggests beginning new habits with actions that take less than two minutes, like reading one page of a book.
+	4.	Make It Satisfying
+Provide immediate rewards to reinforce positive behavior. Celebrating small wins can motivate continued adherence to the habit.
+
+⸻
+
+🧠 Additional Insights
+	•	Habit Stacking: Link new habits to existing routines to create a chain of behaviors. For example, after brushing your teeth, you might immediately do five minutes of meditation.
+	•	Environment Design: Shape your surroundings to support positive habits and deter negative ones. This could involve keeping healthy snacks visible and storing junk food out of sight. ￼
+	•	Tracking Progress: Monitoring your habits can increase accountability and provide motivation. Using a habit tracker or journal can help visualize progress. ￼
+
+⸻
+
+Atomic Habits is lauded for its actionable strategies and clear insights into behavior change. By focusing on small, consistent improvements and aligning habits with personal identity, readers can achieve lasting transformation. The book’s emphasis on systems over goals provides a sustainable approach to personal development. ￼ ￼ ￼
+
+For a more detailed exploration of these concepts, you can visit James Clear’s official summary  ￼ or explore additional resources like Blinkist’s overview  ￼. ￼ ￼
+
+⸻
+
+* TODO Like stepping through a door
+[2025-05-18 Sun 18:04]
+* [[https://longisland.news12.com/cape-air-to-fly-from-macarthur-airport-to-boston-beginning-in-july][[2025-05-29 Thu 11:40]]]
+Cape Air to fly from MacArthur Airport to Boston beginning in July
+* [[https://www.androidpolice.com/reasons-notebooklm-is-future-of-note-taking/][[2025-05-31 Sat 17:06]]]
+Forget Google Keep, OneNote and Evernote, 5 reasons NotebookLM is the future of note-taking
+* [[https://www.xda-developers.com/self-hosted-tool-to-use-my-home-network-while-im-traveling/][[2025-05-31 Sat 16:59]]]
+I use this self-hosted tool to use my home network while I'm traveling
+
+* TODO Being at Kenny’s inspires me to clean my own house, to improve things instead of letting them degrade
+[2025-06-01 Sun 17:57]
+
+* TODO Only today. Way to motivate. It will never be better than today
+[2025-06-03 Tue 11:01]
+
+* TODO Kenny had more to say about Helene, and the 2017?? Hurricane that hit gatlinbirg
+[2025-06-05 Thu 11:42]
+
+* TODO If treadmills bore you, pair routines: brew morning coffee while doing calf raises, stream your favorite show only if you stretch through the first act, or meet a friend for a brisk “walk-and-talk” instead of sitting over fries.
+[2025-06-15 Sun 09:46]
+
+* TODO Find people who need help sailing
+[2025-06-19 Thu 12:23]
+* [[https://fineleatherfurniture.com/products/barley-leather-chair][Barley Leather Chair | Budget Elegance]]
+[2025-06-19 Thu 13:09]
+* [[https://www.clubfurniture.com/products/arthur-chesterfield-leather-tufted-wingback-recliner-chair][Arthur Chesterfield Tufted Wingback Leather Recliner Chair]]
+[2025-06-19 Thu 13:11]
+
+* TODO Integrate tail scale into my workflow
+[2025-06-19 Thu 13:57]
+* [2025-06-22 Sun 13:45]
+https://www.facebook.com/share/18vHhxVbK1/?mibextid=wwXIfr
+* [[https://www.inc.com/jeff-haden/to-break-a-bad-habit-and-create-a-new-one-neuroscience-says-just-make-one-simple-change/91204388][[2025-06-23 Mon 10:52]]]
+To Break a Bad Habit and Create a New One, Neuroscience Says Just Make One Simple Change
+
+* TODO Prioritize the obstacles to your end goal. Eliminate them one at a time.
+[2025-06-23 Mon 15:07]
+
+* [#A] START  Get Adam sandals.
+[2025-06-24 Tue 17:11]
+
+* [#A] Get Adam chocolate
+SCHEDULED: <2025-07-19 Sat>
+[2025-07-18 Fri 20:38]
+
+* TODO Add Kindle and sleep socks to my list
+[2025-07-31 Thu 21:37]
+
+* TODO [#A] How to Kindle and sleep socks to my list
+[2025-07-31 Thu 21:38]
+
+* TODO [#A] Put lozenges in bag
+[2025-08-13 Wed 03:00]
+
+* TODO [#A] Beacon Hill parking sticker
+[2025-09-04 Thu 08:34]
+
+* TODO [#A] Posture
+[2025-09-04 Thu 13:10]
+
+* TODO [#A] Add headphones to packing list
+[2025-09-04 Thu 14:09]
+
+* TODO [#A] Make projector bright
+[2025-09-06 Sat 09:28]
+* DONE [#A] 2018 fit windshield wipers
+CLOSED: [2025-12-18 Thu 04:32]
+- State "DONE"       from "TODO"       [2025-12-18 Thu 04:32]
+[2025-09-06 Sat 09:54]
+
+* TODO [#A] Arthur Brooks column.
+[2025-09-12 Fri 08:28]
+
+* TODO Fix easy drive problem.
+[2025-09-22 Mon 08:12]
+* DONE [#A] Mary’s birthday
+CLOSED: [2025-09-29 Mon 11:35] SCHEDULED: <2025-09-26 Fri>
+- State "DONE"       from "TODO"       [2025-09-29 Mon 11:35]
+[2025-09-24 Wed 23:44]
+* [[https://vegoutmag.com/lifestyle/a-if-your-goal-is-to-be-elegant-say-goodbye-to-these-7-common-habits/][[2025-09-26 Fri 08:16]]]
+If your goal is to be elegant, say goodbye to these 7 common habits
+* [[https://www.forbes.com/sites/traversmark/2025/11/03/2-signs-you-are-in-a-soft-breakup-by-a-psychologist/][[2025-11-04 Tue 08:33]]]
+2 Signs You Are In A ‘Soft Breakup,’ By A Psychologist
+* [[https://vegoutmag.com/lifestyle/k-if-youre-over-70-and-still-do-these-7-things-your-mind-is-sharper-than-most-40-year-olds/][[2025-11-04 Tue 08:33]]]
+If you're over 70 and still do these 7 things, your mind is sharper than most 40-year-olds
+* [[https://www.howtogeek.com/essential-shell-functions-to-improve-your-linux-command-line/][[2025-11-05 Wed 09:16]]]
+8 essential shell functions to improve your Linux command line
+
+* TODO I get up earlier and with less fuzziness when I take only a half of the zolpidem
+[2025-12-01 Mon 05:47]
+
+* TODO Bring box of tissues, wipes, spray
+[2025-12-02 Tue 14:56]
+
+* TODO 10 X thinking
+[2025-12-05 Fri 06:57]
+
+* TODO How to get from level zero to level one.
+[2025-12-05 Fri 06:58]
+
+* How to reduce errors. Pilot error. Baseball metaphor. Just as important to reduce errors as it is to do new things.
+
+* TODO To improve our system, we need to improve each level of the hierarchy. Mental models.
+[2025-12-05 Fri 07:03]
+
+* TODO The goal is always behavior change. Nicole is always raising standards of behavior change. The goal always requires a 10 X change of thinking. How does that tie into system engineering?
+[2025-12-05 Fri 07:03]
+
+* TODO I can only make 10 X exchange if nothing else is acceptable. Any other possibility has to be vomiting inducing
+[2025-12-05 Fri 07:05]
+
+* I need my people... 10x cannot happen w/o people
+* TODO [#B] Eric mattress stuff
+[2025-12-07 Sun 00:51]
+* [[https://en.wikipedia.org/wiki/Goal_setting][Goal setting - Wikipedia]]
+[2025-12-09 Tue 06:51]
+* [[https://mountkiwi.co.nz/collections/wool-jackets-men/products/mens-riverstone-nz-wool-jacket-charcoal?fbclid=IwVERFWAOb45lleHRuA2FlbQIxMABzcnRjBmFwcF9pZA8xNzM4NDc2NDI2NzAzNzAAAR7G41NOzGDV1HcEZ3-HbBc81c89TbsGQZ9PDbIh7iy_qxbPDVQTiJI2JAKqJA_aem_2Nj4CqiqTFDY6LElHHk3Jg][Men's Riverstone NZ Wool Jacket - Charcoal – Mount Kiwi]]
+[2025-12-02 Tue 10:23]
+* [[https://med.stanford.edu/content/dam/sm/s-spire/documents/PD.locke-and-latham-retrospective_Paper.pdf][[2025-12-09 Tue 06:33]]]
+
+* TODO [#A] Accelerating learning
+[2025-12-12 Fri 11:56]

@@ -1,0 +1,1027 @@
+#+title: comm.org
+#+STARTUP: overview
+#+COLUMNS: %25ITEM %TAGS %PRIORITY %TOD
+#+ARCHIVE: ~/Documents/org/beorg/archive/comm_archive.org::datetree/
+* graphics
+#+begin_src plantuml :file img/appetizers.png
+top to bottom direction
+skinparam defaultTextAlignment center
+skinparam nodesep 5
+skinparam ranksep 5
+frame "Charcuterie" as char {
+	usecase "Brie\n"           as br
+	usecase "Portland\nCheese" as pc
+	usecase "Something\nElse"  as se1a
+	usecase "Something\nElse"  as se1b
+pc   -[hidden]down-> br
+se1a -[hidden]down-> se1b
+}
+frame "Veggie\nPlatter" as veggie {
+	usecase "carrots\n" as car
+	usecase "celery\n"  as cel
+	usecase "Something\nElse"  as se2a
+	usecase "Something\nElse"  as se2b
+car  -[hidden]down-> cel
+se2a -[hidden]down-> se2b
+}
+frame "Pastries" as pastries {
+	usecase "Cannoli\nDip"    as cd
+	usecase "Cannoli\nChips"  as cc
+	usecase "Tiramasu\n"        as tm
+	usecase "Something\nElse" as se
+cd -[hidden]down-> cc
+tm -[hidden]down-> se
+}
+frame   "    Shrimp    \n    Appetizer    " as shrimp {
+	usecase "\n<font size=50> Tasty \n<font size=50>Shrimp"    as ts
+'	usecase "Something\nElse"  as se4a
+'	usecase "Something\nElse"  as se4b
+'	usecase "Something\nElse"  as se4c
+'	usecase "Cannoli\nChips"
+'ts   -[hidden]down-> se4a
+'se4b -[hidden]down-> ts
+}
+
+br  -[hidden]down-->  car
+pastries  -[hidden]down-->  shrimp
+'r2 -left-> r4
+@enduml
+#+end_src
+
+#+RESULTS:
+[[file:img/appetizers.png]]
+
+jlac*****
+
+* community
+:PROPERTIES:
+:CATEGORY: community
+:END:
+** habits
+*** TODO community planning SWOT
+SCHEDULED: <2026-01-04 Sun 17:00 +1w>
+:PROPERTIES:
+:STYLE:
+:LAST_REPEAT: [2025-12-28 Sun 12:58]
+:END:
+- State "DONE"       from "TODO"       [2025-10-13 Mon 11:46]
+- State "DONE"       from "TODO"       [2025-10-05 Sun 19:02]
+- State "DONE"       from "TODO"       [2025-09-29 Mon 11:33]
+- State "DONE"       from "TODO"       [2025-09-22 Mon 08:18]
+- State "DONE"       from "TODO"       [2025-09-17 Wed 06:58]
+- State "DONE"       from "TODO"       [2025-09-17 Wed 06:58]
+- State "DONE"       from "TODO"       [2025-08-11 Mon 20:53]
+- State "DONE"       from "TODO"       [2025-08-11 Mon 20:52]
+- State "DONE"       from "TODO"       [2025-08-11 Mon 10:35]
+- State "DONE"       from "TODO"       [2025-07-20 Sun 20:58]
+- State "DONE"       from "TODO"       [2025-07-20 Sun 20:58]
+- State "DONE"       from "TODO"       [2025-07-20 Sun 20:58]
+- State "DONE"       from "TODO"       [2025-06-29 Sun 16:01]
+- State "DONE"       from "TODO"       [2024-08-20 Tue 20:53]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-28 Sun 12:58]
+- State "DONE"       from "WAITING"    [2025-12-28 Sun 12:58]
+- State "DONE"       from "WAITING"    [2025-12-14 Sun 13:42]
+- State "DONE"       from "WAITING"    [2025-12-09 Tue 18:17]
+- State "DONE"       from "WAITING"    [2025-12-09 Tue 18:17]
+- State "DONE"       from "WAITING"    [2025-11-23 Sun 17:12]
+- State "DONE"       from "WAITING"    [2025-11-17 Mon 06:38]
+- State "DONE"       from "WAITING"    [2025-11-17 Mon 06:38]
+- State "DONE"       from "WAITING"    [2025-11-04 Tue 07:51]
+- State "DONE"       from "WAITING"    [2025-11-04 Tue 07:51]
+- State "DONE"       from "WAITING"    [2025-09-04 Thu 07:20]
+- State "DONE"       from "WAITING"    [2025-09-04 Thu 07:20]
+- State "DONE"       from "WAIT"       [2025-08-20 Wed 11:12]
+- State "DONE"       from "WAIT"       [2025-06-23 Mon 11:03]
+- State "DONE"       from "WAIT"       [2025-06-16 Mon 08:06]
+- State "DONE"       from "WAIT"       [2025-06-09 Mon 11:50]
+- State "DONE"       from "WAIT"       [2025-06-09 Mon 11:50]
+- State "DONE"       from "WAIT"       [2025-06-09 Mon 11:50]
+- State "DONE"       from "WAIT"       [2025-05-21 Wed 21:35]
+- State "DONE"       from "WAIT"       [2025-05-21 Wed 21:35]
+- State "DONE"       from "WAIT"       [2025-05-06 Tue 09:08]
+- State "DONE"       from "WAIT"       [2025-04-29 Tue 08:30]
+- State "DONE"       from "WAIT"       [2025-04-22 Tue 16:07]
+- State "DONE"       from "WAIT"       [2025-04-22 Tue 16:07]
+- State "DONE"       from "WAIT"       [2025-03-19 Wed 12:35]
+- State "DONE"       from "WAIT"       [2025-03-11 Tue 10:44]
+- State "DONE"       from "WAIT"       [2025-01-22 Wed 22:47]
+- State "DONE"       from "WAIT"       [2025-01-22 Wed 22:47]
+- State "DONE"       from "WAIT"       [2025-01-22 Wed 22:47]
+- State "DONE"       from "WAIT"       [2025-01-22 Wed 22:47]
+- State "DONE"       from "WAIT"       [2025-01-22 Wed 22:47]
+- State "DONE"       from "WAIT"       [2024-12-16 Mon 20:50]
+- State "DONE"       from "WAIT"       [2024-12-16 Mon 20:50]
+- State "DONE"       from "WAIT"       [2024-12-03 Tue 11:11]
+- State "DONE"       from "WAIT"       [2024-11-27 Wed 14:03]
+- State "DONE"       from "WAIT"       [2024-11-22 Fri 10:31]
+:END:
+** Community Events
+** contact woody to visit
+** jan travel, with trixi?                                             :COMM:
+ [2023-11-24 Fri]
+savannah, new orleans, orlando, miami.
+ https://www.google.com/travel/flights/search?tfs=CBwQAho2EgoyMDI0LTAxLTE5KAAyAkFBMgJETDICQjZqDAgCEggvbS8wMWN4X3IMCAMSCC9tLzBmMnYwGjYSCjIwMjQtMDEtMjEoADICQUEyAkRMMgJCNmoMCAMSCC9tLzBmMnYwcgwIAhIIL20vMDFjeF9AAUgBcAGCAQsI____________AZgBAQ&tfu=EgIIASIDCgEw&hl=en-US&gl=us&curr=USD
+** bogies place                                                       :ADVEN:
+ [2023-11-22 Wed]
+** Get packing bags
+[2023-11-13 Mon 13:24]
+** TODO community: https://www.theatlantic.com/ideas/archive/2023/05/poverty-in-america-book-matthew-desmond-interview/674058/
+ [2023-05-14 Sun]
+* TODO presents [25/39]                                             :project:
+:PROPERTIES:
+:COOKIE_DATA: todo recursive
+:END:
+** TODO shirt folding board? have to try out
+** TODO get present
+SCHEDULED: <2026-01-04 Sun 16:00 +1d>
+:PROPERTIES:
+:STYLE: habit
+:LAST_REPEAT: [2026-01-03 Sat 12:43]
+:END:
+- State "DONE"       from "TODO"       [2026-01-03 Sat 12:43]
+- State "DONE"       from "TODO"       [2025-12-18 Thu 04:14]
+:LOGBOOK:
+CLOCK: [2025-12-21 Sun 19:19]--[2025-12-21 Sun 20:46] =>  1:27
+- State "DONE"       from "WAITING"    [2025-12-16 Tue 20:25]
+- State "DONE"       from "WAITING"    [2025-12-15 Mon 20:39]
+- State "DONE"       from "WAITING"    [2025-12-14 Sun 19:40]
+:END:
+** TODO Trixi [0/1]
+*** STARTED framed chart
+** Eric Part 1 [6/9]
+*** TODO Origami
+*** DONE actual stocking or sling bag or something
+CLOSED: [2025-12-23 Tue 22:52]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:52]
+:END:
+*** DONE book
+CLOSED: [2025-12-23 Tue 23:08]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 23:08]
+:END:
+*** DONE calendar
+CLOSED: [2025-12-23 Tue 22:54]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:54]
+:END:
+*** WAITING lego bonzai
+*** DONE Eric Calendar
+CLOSED: [2025-12-23 Tue 23:06]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 23:06]
+:END:
+*** WAITING collision car
+
+*** DONE winter sweater
+CLOSED: [2025-12-23 Tue 22:54]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:54]
+:END:
+*** DONE weekly planner
+CLOSED: [2025-12-23 Tue 22:56]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:56]
+:END:
+** Eric Part 2 [7/7]
+*** DONE silver eagle
+CLOSED: [2025-12-23 Tue 22:52]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:52]
+:END:
+*** DONE gold eagle
+CLOSED: [2025-12-23 Tue 22:52]
+:LOGBOOK:
+- State "DONE"       from "LATER"      [2025-12-23 Tue 22:52]
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:52]
+:END:
+*** DONE fingerless gloves
+CLOSED: [2025-12-23 Tue 22:52]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:52]
+:END:
+*** DONE tile for wallet
+CLOSED: [2025-12-23 Tue 22:52]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:52]
+:END:
+*** DONE northeast map
+CLOSED: [2025-12-23 Tue 23:02]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 23:02]
+:END:
+*** DONE southwestr map
+CLOSED: [2025-12-23 Tue 22:52]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:52]
+:END:
+*** DONE socks & watch cap
+CLOSED: [2025-12-23 Tue 22:52]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:52]
+:END:
+
+** Adam Part 1  [5/7]
+*** TODO Origami's
+*** DONE actual stocking, or sling bag etc
+CLOSED: [2025-12-21 Sun 19:20]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-21 Sun 19:20]
+:END:
+*** DONE book
+CLOSED: [2025-12-23 Tue 23:08]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 23:08]
+:END:
+*** DONE periodic table
+CLOSED: [2025-12-23 Tue 22:54]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:54]
+:END:
+*** WAITING collision car
+*** DONE sweater (I hope)
+CLOSED: [2025-12-23 Tue 22:54]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:54]
+:END:
+*** DONE weekly planner
+CLOSED: [2025-12-23 Tue 22:56]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:56]
+:END:
+** adam part 2 [7/7]
+*** DONE gold eagle
+CLOSED: [2025-12-23 Tue 22:53]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:53]
+:END:
+*** DONE silver eagle
+CLOSED: [2025-12-23 Tue 22:53]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:53]
+:END:
+*** DONE fingerless gloves
+CLOSED: [2025-12-23 Tue 22:53]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:53]
+:END:
+*** DONE tile for wallet
+CLOSED: [2025-12-23 Tue 22:53]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:53]
+:END:
+*** DONE southwest map
+CLOSED: [2025-12-23 Tue 22:53]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:53]
+:END:
+*** DONE northeast map
+CLOSED: [2025-12-23 Tue 22:53]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:53]
+:END:
+*** DONE socks & watch cap
+CLOSED: [2025-12-23 Tue 22:53]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-23 Tue 22:53]
+:END:
+** TODO David [0/1]
+*** WAITING calendar
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-12-20 Fri 16:16]
+:END:
+
+** TODO Mary [0/1]
+*** TODO calendar
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-12-20 Fri 16:16]
+:END:
+
+** STARTED Cards
+:LOGBOOK:
+CLOCK: [2025-12-17 Wed 12:01]--[2025-12-17 Wed 12:41] =>  0:40
+:END:
+*** greg, oleg
+
+* NYC trip                                                       :oldproject:
+** DONE fix booking
+CLOSED: [2025-12-03 Wed 07:36]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-12-03 Wed 07:36]
+CLOCK: [2025-12-02 Tue 21:43]--[2025-12-02 Tue 23:00] =>  1:17
+:END:
+* Eric laptop [3/3]                                              :oldproject:
+:PROPERTIES:
+:CATEGORY: laptop
+:END:
+** DONE [#A] print computer table
+CLOSED: [2025-11-16 Sun 20:28] SCHEDULED: <2025-11-15 Sat 09:00>
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-11-16 Sun 20:28]
+:END:
+** DONE [#A] discuss computers with eric using table
+CLOSED: [2025-11-16 Sun 20:28] SCHEDULED: <2025-11-15 Sat 13:00>
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-11-16 Sun 20:28]
+:END:
+** DONE [#A] make eric computer comparison table.
+CLOSED: [2025-11-13 Thu 15:53] SCHEDULED: <2025-11-09 Sun 14:00>
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-11-13 Thu 15:53]
+- State "DONE"       from "WAITING"    [2025-11-08 Sat 19:40]
+:END:
+ [2025-11-06 Thu]
+* realID                                                            :project:
+:PROPERTIES:
+:CATEGORY: realID
+:END:
+** TODO [#B] AA Newton Branch Office,
+SCHEDULED: <2026-01-02 Fri 12:50>
+ [2025-11-14 Fri]
+165 Needham Street, Unit N303 Newton, MA 02461 (617) 332-9900
+
+** DONE [#A] find draper old w2 with ssn
+CLOSED: [2025-11-14 Fri 18:41]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-11-14 Fri 18:41]
+:END:
+** DONE [#B] find 2nd way to get ssn
+CLOSED: [2025-11-14 Fri 18:41]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-11-14 Fri 18:41]
+:END:
+** TODO [#B] get military service
+SCHEDULED: <2025-12-20 Sat 13:00>
+:LOGBOOK:
+CLOCK: [2025-11-14 Fri 11:34]--[2025-11-14 Fri 12:31] =>  0:57
+:END:
+ [2025-11-06 Thu]
+
+** DONE [#A] get w2 from amy if she has one
+CLOSED: [2025-11-17 Mon 06:30] SCHEDULED: <2025-11-15 Sat 12:00>
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-11-17 Mon 06:30]
+:END:
+* Eric Shoes                                                        :project:
+:PROPERTIES:
+:CATEGORY: e shoes
+:END:
+** TODO [#A] return shoes by list, or all at once.
+** TODO [#B] army/ navy store for watch cap boots, clarks etc
+
+** DONE [#A] show eric shoes
+CLOSED: [2025-11-17 Mon 06:31] SCHEDULED: <2025-11-15 Sat 12:00>
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-11-17 Mon 06:31]
+:END:
+* actions
+:PROPERTIES:
+:ORDERED: t
+:END:
+** DONE [#B] tennessee travel, probably march? April? Cold...
+CLOSED: [2025-07-02 Wed 20:05]
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-07-02 Wed 20:05]
+:END:
+
+** TODO [#B] Submit passport docs                                 :community:
+[2023-11-09 Thu 06:50]
+** DONE [#A] plan visit Adam
+CLOSED: [2025-08-18 Mon 07:50] SCHEDULED: <2025-07-19 Sat>--<2025-07-14 Mon>
+:PROPERTIES:
+:LAST_REPEAT: [2025-06-24 Tue 23:49]
+:END:
+- State "DONE"       from "TODO"       [2025-08-18 Mon 07:50]
+- State "DONE"       from "TODO"       [2025-06-24 Tue 23:49]
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-12-03 Tue 13:13]
+- State "DONE"       from "WAIT"       [2024-11-24 Sun 22:08]
+- State "DONE"       from "WAIT"       [2024-11-22 Fri 10:26]
+- State "DONE"       from "WAIT"       [2024-11-22 Fri 10:26]
+- State "DONE"       from "WAIT"       [2024-10-13 Sun 12:37]
+- State "DONE"       from "WAIT"       [2024-09-29 Sun 14:16]
+:END:
+
+** TODO [#A] Celia
+** TODO [#B] call kenny!                                               :COMM:
+** TODO [#B] add assumption choir picture to eric's collage            :COMM:
+ [2023-12-24 Sun]
+** TODO [#B] visit Jay Lind
+** TODO [#B] AAA for Adam gift membership
+** TODO [#B] visit david
+** TODO [#B] write, plan, visit DC
+** TODO [#B] visit Tom Tillory
+** TODO [#B] visit TJ Plona
+** TODO [#B] visit josie/ art                                          :COMM:
+ [2023-11-24 Fri]
+** TODO [#B] visit pam
+** TODO [#B] visit Bryan McLaughlin
+** TODO [#B] visit janet and who?
+** TODO plan may, include kenny, trixi, eric, etc.
+** notes to Jay, Pam, DC, Bryan, kenny
+:PROPERTIES:
+:LAST_REPEAT: [2025-03-11 Tue 10:45]
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-03-11 Tue 10:45]
+- State "DONE"       from "WAIT"       [2025-03-02 Sun 17:52]
+- State "DONE"       from "WAIT"       [2025-03-02 Sun 17:51]
+:END:
+** TODO [#A] plan trixi restorative yoga class :community:  [2024-09-08 Sun]
+** TODO [#B] new republik
+** TODO [#B] Eric Jacket
+** TODO [#B] umass alumni day
+** TODO [#B] trixi to tobacco museum; maybe two day trip?
+** TODO [#B] Go to send something with Linda Linda and Bob.
+[2023-11-11 Sat 17:36]
+** TODO ERIC/ ADAM DTR VISITS/ MEDICATIONS! check health care usaage.  :COMM:
+ [2023-12-03 Sun]
+** TODO cambridge roof garden, other roof gardens.
+** adam airpods
+** adam coffee stuff
+** eric another nintendo game
+** cannolis for houses
+** TODO italian easter eggs for everyone
+** TODO [#E] 1st job list for trixi
+** talk to Adam about UMASS
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2022-12-26 Mon 11:16]
+:END:
+** TODO [#E] plan cook for Trixi
+** TODO [#E] put up 1st 2 grids, 1st ceiling tiles
+** TODO get Adam shoes
+** TODO [#E] get Adam a suit
+** TODO Eric try out Uber
+** SOMEDAY eric frame poster
+** SOMEDAY glass for eric
+** Kenny
+** Jay
+** Jerry
+
+* CAPTURED
+** [#D] mail/ text everyone
+* Events
+** TODO Eric            <2025-09-17 Wed>
+** TODO TXI Union Oyst  <2025-09-18 Thu>
+** TODO Trixi Nine      <2025-09-19 Fri>
+** TODO Trixi BOS->MXG  <2025-09-26 Fri>
+** TODO Trixi MXG->BOS  <2025-09-28 Sun>
+** DONE Trixi BOS->MIA  <2025-10-01 Wed>
+CLOSED: [2025-10-05 Sun 07:59]
+- State "DONE"       from "TODO"       [2025-10-05 Sun 07:59]
+** DONE Trixi MIA->BOS  <2025-10-03 Fri>
+CLOSED: [2025-10-05 Sun 08:00]
+- State "DONE"       from "TODO"       [2025-10-05 Sun 08:00]
+** TODO Eric BOS->MSY   <2025-10-16 Thu>                            :project:
+:PROPERTIES:
+:ORDERED: t
+:CATEGORY: COMM
+:END:
+*** START flight
+:LOGBOOK:
+CLOCK: [2025-08-27 Wed 16:21]--[2025-08-27 Wed 16:31] =>  0:10
+:END:
+*** TODO [#B] hotel
+** TODO Eric MSY->BOS
+<2025-10-26 Sun>
+
+** DONE Jackie et al    <2025-07-26 Sat>
+** DONE Trixi GDN       <2025-07-24 Thu>
+** DONE Trixi Rosanne   <2025-07-20 Sun>
+** DONE Trixi MOM       <2025-08-01 Fri>
+** DONE Adam  GDN       <2025-08-16 Sat>
+CLOSED: [2025-08-27 Wed 16:45]
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-08-27 Wed 16:45]
+:END:
+
+** DONE Trixi PWM       <2025-08-21 Thu>--<2025-08-25 Mon>
+CLOSED: [2025-08-27 Wed 16:45]
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-08-27 Wed 16:45]
+:END:
+
+** DONE Trixi Dentist   <2025-08-28 Thu>
+CLOSED: [2025-09-14 Sun 14:13]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-09-14 Sun 14:13]
+:END:
+** DONE John GDN->EVT   <2025-08-29 Fri>
+CLOSED: [2025-09-14 Sun 14:13]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-09-14 Sun 14:13]
+:END:
+** DONE Trixi Fenway    <2025-09-01 Mon>
+CLOSED: [2025-09-04 Thu 07:45]
+- State "DONE"       from "TODO"       [2025-09-04 Thu 07:45]
+** DONE Trixi-John BD   <2025-09-05 Fri>
+CLOSED: [2025-09-14 Sun 14:13]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-09-14 Sun 14:13]
+:END:
+** DONE blk party EVT   <2025-09-06 Sat>
+CLOSED: [2025-09-14 Sun 14:13]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-09-14 Sun 14:13]
+:END:
+** DONE [#A] The Steely Dan tribute August 1.
+CLOSED: [2025-08-02 Sat 20:05] SCHEDULED: <2025-08-01 Fri>--<2025-08-01 Fri>
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-08-02 Sat 20:05]
+:END:
+
+** DONE David party
+CLOSED: [2025-08-02 Sat 20:01] SCHEDULED: <2025-07-19 Sat>--<2025-07-19 Sat>
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-08-02 Sat 20:01]
+:END:
+
+CLOSED: [2025-08-02 Sat 19:57] SCHEDULED: <2025-07-20 Sun>--
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-08-02 Sat 19:57]
+:END:
+
+CLOSED: [2025-08-02 Sat 19:57] SCHEDULED: <2025-07-24 Thu>--<2025-07-24 Thu>
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-08-02 Sat 19:57]
+:END:
+
+** DONE Trixi to NY
+CLOSED: [2025-08-05 Tue 16:39] SCHEDULED: <2025-08-01 Fri>--<2025-08-03 Sun>
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-08-05 Tue 16:39]
+:END:
+
+** Get Adam and Eric to Princeton <2022-10-07 Fri>
+** Eric lunch
+
+** DONE [#A] The Steely Dan tribute August 1.
+CLOSED: [2025-08-02 Sat 20:05] SCHEDULED: <2025-08-01 Fri>--<2025-08-01 Fri>
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-08-02 Sat 20:05]
+:END:
+
+** DONE David party
+CLOSED: [2025-08-02 Sat 20:01] SCHEDULED: <2025-07-19 Sat>--<2025-07-19 Sat>
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-08-02 Sat 20:01]
+:END:
+
+** DONE Trixi Rosanne
+CLOSED: [2025-08-02 Sat 19:57] SCHEDULED: <2025-07-20 Sun>--<2025-07-20 Sun>
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-08-02 Sat 19:57]
+:END:
+
+CLOSED: [2025-08-02 Sat 19:57] SCHEDULED: <2025-07-24 Thu>--<2025-07-24 Thu>
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-08-02 Sat 19:57]
+:END:
+
+CLOSED: [2025-08-02 Sat 19:57] SCHEDULED: <2025-07-26 Sat>
+CLOSED: [2025-08-02 Sat 19:57] SCHEDULED: <2025-07-26 Sat>--<2025-07-26 Sat>
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-08-02 Sat 19:57]
+:END:
+
+** DONE Trixi Laura
+CLOSED: [2025-08-02 Sat 19:57] SCHEDULED: <2025-07-27 Sun>--<2025-07-27 Sun>
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-08-02 Sat 19:57]
+:END:
+
+** DONE Waltham dive bar  <2022-09-11 Sun>
+<2022-09-11 Sun>
+CLOSED: [2025-07-02 Wed 20:14]
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-07-02 Wed 20:14]
+:END:
+** DONE red sox, trixi comes after church for nap
+SCHEDULED: <2023-06-04 Sun>
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2023-06-14 Wed 12:49]
+:END:
+ [2023-05-30 Tue]
+** DONE Portland <2022-09-17 Sat>--<2022-09-18 Sun>
+CLOSED: [2025-07-02 Wed 20:14]
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-07-02 Wed 20:14]
+:END:
+
+** DONE Central MA <2022-09-30 Fri>--<2022-10-01 Sat>
+CLOSED: [2025-07-02 Wed 20:14]
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-07-02 Wed 20:14]
+:END:
+
+** DONE Eric
+CLOSED: [2025-07-04 Fri 14:38] SCHEDULED: <2025-07-03 Thu>--<2025-07-03 Thu>
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-07-04 Fri 14:38]
+:END:
+
+* Trixi Notes
+** a little cream cheese? secret snack
+* Eric, last day of class
+SCHEDULED: [2023-04-27 Thu]
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2023-05-15 Mon 02:27]
+:END:
+[2023-04-08 Sat 14:41]
+
+* DONE [#B] FIT car mats
+CLOSED: [2025-01-22 Wed 22:43] SCHEDULED: <2024-12-17 Tue>
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2025-01-22 Wed 22:43]
+:END:
+[2024-12-09 Mon 05:13]
+* 2024
+** Q3
+*** 2024-08 August
+**** <2024-08-24 Sat 10:00> Jackie Breakfast
+**** <2024-08-26 Mon 19:00> Red Sox w/ Trixi
+**** <2024-08-30 Fri 19:00> West End w/ Trixi
+
+*** 2024-09-September
+**** [2024-09-05] today at Chris gym                                   :pers:
+deadlifts
+bench press
+sleep something? Stretch
+capture more about isometric exercises. Lots of information. Muscle, joints, how a joint is built, problem may be rotation, pail and rail. Great stuff.
+cat and cow pose
+
+**** DONE <2024-09-18 Wed> eric philedelphia                      :community:
+CLOSED: [2024-09-29 Sun 14:18]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-29 Sun 14:19
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: community/actions
+:ARCHIVE_CATEGORY: community
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-29 Sun 14:18]
+:END:
+
+**** DONE <2024-09-21 Sat> Jeff's Dad                             :community:
+CLOSED: [2024-09-29 Sun 14:19]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-29 Sun 14:19
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: community/actions
+:ARCHIVE_CATEGORY: community
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-29 Sun 14:19]
+:END:
+
+**** DONE See Mary
+CLOSED: [2024-09-08 Sun 21:49]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 21:49
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: community/actions
+:ARCHIVE_CATEGORY: COMM ACT
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-08 Sun 21:49]
+:END:
+
+***** 2024-09-September
+**** DONE <2024-09-15 Sun> Grant comes up for Trixi
+CLOSED: [2024-09-14 Sat 15:52]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-15 Sun 22:22
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: community/actions
+:ARCHIVE_CATEGORY: community
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-14 Sat 15:52]
+:END:
+
+*** DONE [#A] bus trip with Eric <2024-08-24 Sat>
+CLOSED: [2024-09-08 Sun 14:02]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 14:02
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: community/actions
+:ARCHIVE_CATEGORY: COMM ACT
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-08 Sun 14:02]
+:END:
+
+*** 2024-07-17 Wednesday
+**** NOTE: adam                                                        :comm:
+what does adam need? what does he do?
+cash
+mcdonalds
+school
+science
+clothes
+sneakers/ shoes
+hockey
+basketball
+F1 not so much.
+apartment living
+computer case
+**** NOTE: adam                                                        :comm:
+security deposit 1 month
+1st month
+50/ week for food, so
+eric, bus training program.
+eric resume
+*** DONE [#A] card to mary w/ $100
+CLOSED: [2024-08-18 Sun 11:48]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 14:02
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: community/actions
+:ARCHIVE_CATEGORY: COMM ACT
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-08-18 Sun 11:48]
+:END:
+*** DONE [#A] get Eric plane tickets
+CLOSED: [2024-08-23 Fri 04:01] SCHEDULED: <2024-08-21 Wed>
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 14:02
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: community/actions
+:ARCHIVE_CATEGORY: COMM ACT
+:ARCHIVE_TODO: DONE
+:END:
+- State "DONE"       from "TODO"       [2024-08-23 Fri 04:01]
+
+*** DONE <2024-08-21 Wed 11:00> redemption training
+CLOSED: [2024-08-23 Fri 03:59]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 14:00
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: personal/actions
+:ARCHIVE_CATEGORY: PERSONAL
+:ARCHIVE_TODO: DONE
+:END:
+- State "DONE"       from "TODO"       [2024-08-23 Fri 03:59]
+** Q4
+*** 2024-10 October
+**** 2024-10-21 Monday
+***** NOTE: to trixi                                                   :comm:
+Nice to wake up this morning with some separation in my brain from work and non-work. Reminds me to keep them separated. It seems I need two or three days to use the jaws of life to separate my work and non-work brain.
+
+Seeing the ocean and harbor just pop up over the hill as we are driving into Plymounth was a moment of remembering how I felt as a kid when I'd 1st see the ocean after a long drive to it. Same thing seeing the Sagamore bridge when it first comes up over the horizon. Just a moment of chill saying that perspectives are about to shift.
+
+The gimlets were so good. What an incredibly good find. The rest of the cocktails were good and relaxing, but the gimlets were extraordinary!
+
+The room and the bed were amazing. Helf the fun of the trip was winding our way up and around the bed. Very nice relazing, chatting, curling up. Very special. And OK, we'll have to agree on who controls the gas fireplace next time. I'm hoping you harvested some of that heat for the future.
+
+The weather was so amazing! Breakfast outside at the Tea Room, sitting at the bar outside in Plymouth, sitting at the end of the canal, no cold weather to chase us back to artificial heat.
+
+It was interesting to hear some of your reflections on past lives in the cape area. It was all good to me, fills in a lot more Trixi background. And I'm glad you can sit for a while and just watch things happen. There is an art to just listening. The end of the canal is a great place for listening. And catching some outside conversations for background. Ilsa and (what name did we pick for the guy?).
+
+The cape is interesting as the culture is so different. The fact that there are not 100 asian fusion restaurants, but some good watering holes. And a few old beater cars/ trucks that would never be seen in Boston.
+
+The seafood was great. And the Short rib and mushroom ravioli was so very good at the Belfry. Sad we didn't get a bartender to match the food, but they have an excellent chef. And the menu at Landfall was very 1970s comfortable. A nice contrast to Boston up-to-the-minute-modern. The lobster was fun to work through.
+
+I hope you got to unwind sufficiently to have a reference for the future Trixi. Almost makes one want to frame one of the canal end pictures to remember that feeling existed when you come home from a crazy day at work. For me, I feel like I can see the bigger picture out there, rather than the tiny next-hour picture I see when working here.
+
+Quick shower and bicycle to Cambridge; I hope somehow it's either graceful for you or that you can escape. Let me know how the crazy meeting and crazy bid all went...
+
+*** 2024-11 November
+**** [2024-11-24 Sun] community note
+
+*** 2024-12 December
+**** <2023-12-17 Sun> Trixi Dec 17th Celebration. Boston Lights, cocktail bar, bin26.
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-02 Mon 20:15
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Community/Community Events
+:ARCHIVE_CATEGORY: capture
+:END:
+**** <2023-12-19 Tue> Eric to Boston, boston lights, shopping, etc.
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-02 Mon 20:15
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Community/Community Events
+:ARCHIVE_CATEGORY: capture
+:END:
+**** <2023-12-24 Sun> eric xmas church
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-02 Mon 20:15
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Community/Community Events
+:ARCHIVE_CATEGORY: capture
+:END:
+**** <2023-12-16 Sat> TODO schedule drive with Eric, see jackie and dick :COMM:
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-02 Mon 20:15
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Community/Community Events
+:ARCHIVE_CATEGORY: capture
+:END:
+**** <2023-12-21 Thu> Trixi XMAS celebration
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-02 Mon 20:15
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Community/Community Events
+:ARCHIVE_CATEGORY: capture
+:END:
+**** <2023-12-30 Sat>--<2024-01-01 Mon> Trixi NYE Celebration
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-02 Mon 20:15
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: Community/Community Events
+:ARCHIVE_CATEGORY: capture
+:END:
+
+** Q1
+*** DONE eric mission trip help
+CLOSED: [2024-09-08 Sun 21:47]
+:PROPERTIES:
+:ARCHIVE_TIME: 2024-09-08 Sun 21:47
+:ARCHIVE_FILE: ~/Documents/org/beorg/capture.org
+:ARCHIVE_OLPATH: community/actions
+:ARCHIVE_CATEGORY: COMM ACT
+:ARCHIVE_TODO: DONE
+:END:
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2024-09-08 Sun 21:47]
+CLOCK: [2024-02-19 Mon 11:29]--[2024-02-19 Mon 12:17] =>
+0:48
+:END:
+* 2025
+** 2025-01 January
+*** 2025-01-07 Tuesday
+**** [2025-01-07 Tue] eric friday? Or Sat? Or Sun? Anyone else while I am there?
+*** 2025-01-29 Wednesday
+**** [2025-01-29 Wed] trixi
+Exel Trixi,
+
+sipping some lillet since my part of the presentation is over. Obviously means I'm still in Boston. I'll have to get out if the temp is as high as you mention.
+
+ I'm very glad the new work folk are spending some face time with you. Don't know if it's just one step in a long line of steps, or if they are close to decisions. I absolutely believe that it's causing anxiety. Very hard to be all zen about it. From my standpoint you've done every you can by decades of experience, and that you can control. I believe if/ when they make any decisions it's much more on their perspective on what needs to be done, rather than you saying the absolute correct thing or not. I'm certain that your Trixi-curiosity and Trixi-organization mind will turn on when you walk-through. Nothing to do but play cards tonight!
+
+ Funny that you get a day of Daisy. How does she choose which meetings to attend? Was today just Jetblue day for her? I'm glad she asked about me; I'm sure she doesn't want to spend much time thinking about old-people relationships :-) . Maternity will win in the end. Do you think she'll give birth to a bowling ball? That would be very in-elegant.
+
+ You'll have to let me know whether you got to do your taxes. I'm still not certain whether I'll have my past CPA or whether I'll also be on my own. We'll see what happens.
+
+ My portion of the prep meeting went OK. Still on listen-mode. Very much a lot to do, but I skated by today. Actual presentaions to DARPA are next Thursday/ Friday. I think my portions are Friday. Of course I get two presentations, and addition to a third presentation. Always fun. But interesting integrating information from different places. I don't know how my tech director keeps up; he's got to be entirely present for the entire prep meeting, which started at noon and is going to 1700. I don't have the mental bandwidth to do that. I flake out.
+
+ OK, back to the meeting. I look forward to a break from work focus tomorrow night. I'll less look forward to the dentist Friday, but I'll pretend that's happening to a different person. Keep the faith while your week continues Trixi, and good luck tonight at cards!
+
+ Remoting to long meetings John
+** 2025-03 March
+*** 2025-03-07 Friday
+**** [2025-03-07 Fri] plans for trixi
+ trixi coming at 17:30
+ clean house would be good.
+ movie would be fun
+ snacks would be nice.
+ cocktail would be nice
+ farro soup?
+ something I can fry up in the pan?
+ target sheets?
+** 2025-04 April
+*** 2025-04-04 Friday
+**** [2025-04-04 Fri] trixi
+ Friday Trixi,
+
+ People who buy yippy dogs must know beforehand, right? When they take the dog for a walk, they will be shussing the dog through the entire walk? There should be a paper they have to sign when getting the dog: "I commit to spending all my time trying to keep my dog quiet. I commit to giving her only canned food, and placing a special elevated bed with fur lining for her"
+
+ I'm eating sushi for breakfast since I didn't eat it last night. I realize the sell by date is in terms of hours rather than days... but not a bad breakfast. The Bolognese last night was only OK. Not any better than Primo Pizza. A little sad. I need a Santarpio's version of bolognese. Weird how a few things are hard to find in Boston. For the 500 or so pizza places only Santarpio's meets my meat-lover's pizza standards. Though I will say that Regina's pizza is as good as advertised. I'd never be embarrassed to introdue Regina's to a new Boston person.
+
+ I'm dissappointed in myself for not working out this weekend with you earlier. I know I've been recharging, but I know how you like to have a plan. I thought an abrupt change for you to go to Kingston would be pretty hard. I think an overnight in Northampton would be fun. Would meet the idea of adventuring west, as well as having a good destination for small city discovery. Definitely all caps on the SMALL.
+
+ I'll write more, but am feeling the need for movement on things; lots to do to job-shop, move around, do some financial stuff, make more slide materials etc. I need to figure out if Eric is going to be part of my plans as well. I do look forward to seeing you tonight, things to discuss and plans to make. I'll bring the bag of mini-clothespins.
+
+ not-enough-good-Bolognese-in-the world John
+*** 2025-04-11 Friday
+**** [2025-04-11 Fri] trixi
+ Wow, my body has voted today down. Like it does not intend to cooperate. My muscles are complaining that I'm doing things they are not designed for, like
+ deadlifts and squats. My tummy is complaining that i've been eating too many eggs and summer sausage (a Whole Foods find) and clif bars, and not enough delicate flowers. Oh, and too much peanut butter. The gostro system is just stopped and whining. My head is mad that I'm not letting it watch youtube or read news. And I'm cold. wahhhhhhhh
+
+ Fortunately today has nothing critcal. Important work but no one shouting to have anything done. So I can move slow, take a nap, and get some walking in later. I drink two quarts of water. My physical systems should recover. They just want to be pampered.
+
+ One thing I've realized is that I could work a long time without talking to people. I'm the perfect WFH person. I remember during COVID, some people writing that finally they could work as they wanted: no on in the physical vicinity, separated by a screen, when they shut down a meeting it goes back to quiet. I think I'm like that. I have to put a feedback action on everything I do so that I'll force myself to discuss any action I've taken with a specific person. Feedback is no necessary in all aspects of life, and I'm so resistent to getting it. I don't hate feedback, I'm just lazy in setting it up. As you would know.
+
+ I can see if someone is retired, they could go down to zero feedback without a care in the world. I could do that so easily. One way street though. If you don't have anyone over, it makes it harder in the future to have anyone over.
+
+ The end table is out for delivery. What's the chance it will land in the correct place? Should be here by noon. Still no plan with Eric; he's working tonight and tomorrow night. We'll work it out, but his schedule doesn't help.
+
+ I'll get back to work, but I have to take a little recovery time. then onward and forward! Hope your tooth work still allows you to move forward. If not, and you have to shift things around, don't fret.... it'll all work out in the long run.
+
+ Slow John
+*** 2025-04-14 Monday
+**** [2025-04-14 Mon] trixi
+It's bright for once in the apartment. Thank God. I did pick up another plant. I'll have to send you a picture. You will recognize it from top shelf
+
+Finally, after months, I have my UMASS visit this week. Early tomorrow morning for bloodwork. Wednesday afternoon for the doctors appointment. Well, I'd be given more months to live independently? I entirely ignore these things until the appointment comes up then I realize it's the single that that could affect my life more than anyting.
+
+The two other things, or flags, that will tell me how my life will go: taxes. The good news on taxes is that I got a short note from my accountant that he needs to put me on extension but that I've over paid so I will not owe anything. That's big news. The second thing is whether I will find work in the next two weeks.
+
+So the three things: work, taxes, and health will tell me the future. With all that news, I can pull the trigger on re-upping my apartment lease. Likely this will happen as we'd predict. The future will be similar to the past. But not always so.
+
+Hoping your time with your mom was good. Understand if it's a little fractured. You were pretty quiet on your end. I'm guessing a lot going on in that big brain of yours.
+
+I did wake up at 6am without all my alarm clocks, which is good. Ideally this can continue. Also, the only new news, but sad news from ORH, is that Adam and Jaimie broke up. It didn't sound great. So sad after about 4-5 years. Also sounds, 2nd hand, that it wasn't graceful. I guess that's not uncommon in college. I think every year in college is like 5 years in the work world afterward.
+
+I'll send this now as I have many things to do. I'll check in. Glad that your trip was successful and that you are on the other side of it!
+
+Many tasks John
+*** 2025-04-19 Saturday
+**** [2025-04-19 Sat] good friday
+ This Good Friday, the Old South Chamber Chorus and soloists will present a performance of Sir John Stainer’s passion oratorio The Crucifixion, a musical retelling of our redeemer’s final hours.
+ Modeled on the great passion settings of Bach, Stainer’s oratorio is among the most popular English-language works depicting the events surrounding Christ’s death.
+ Premiered in 1887 — roughly contemporaneous with the New Old South Church edifice — the work combines recitatives, solos and masterful choruses that range from graphic shouts of “Crucify!” to the work’s beloved centerpiece, “God So Loved the World.”
+** 2025-05 May
+*** 2025-05-07 Wednesday
+**** [2025-05-07 Wed] trixi
+Missile Defense Trixi,
+
+Hey, went for a walk and think. Here is what is up. My temperature seems good. My health feels good. But my groin pain is increasing slightly. I am going to write a note to UMASS to let them know.
+
+My preference is that we all wait and see, and plan for a blood draw Friday. Whether they would want other testing this week we'd have to see. I'd imagine based on past experience, they would either wait or schedule an ultrasound.
+
+These medical things are frustrating. They unwind your life while you are trying to do other things. My plan is to be ready for change, but keep everything moving as planned. I need to do work, we have a plan. Tomorrow may reveal something, or not. I'll clean the house, pack a bag in case someone hits an alarm. Would get me to pack early for Northampton!
+
+You cannot imagine the doubt and worry these things bring. It's like a curse. Cloud over everything. But nothing else to do. I'm distracted in work. But I feel fine. I have a plan at least until tomorrow.
+
+I know this freaks you out. Believe me, I worry specifically about that as well. I very much worry about putting the burden of worry on anyone else. I'm like the cat who just wants to go out behind the barn all alone. But if it's alright with you, we'll take this day to day. I have a plan for today and will see what tomorrow brings. My experience is that no one calls an ambulance unless their is a clear emergency. UMASS either waits to see or schedules tests or bloodwork. I would keep our Northampton plan. But you need to know my concerns and what is going on here.
+
+More later, back to work. I appreciate your reading Trixi.
+** 2025-08 August
+*** 2025-08-19 Tuesday
+**** [2025-08-19 Tue] trixi
+ The good and bad
+ Tuesday Trixi,
+ Hard time concentrating. Definitely a slow roll cold. Won't stop me from going to Portland, but definitely slowing me down. Trying various things to keep it at bay. I felt it Sunday but powered through to see Adam. We'll power through as well. I may need more naps...
+
+ Still thinking through time with Adam. He related a lot, almost a list of things in his mind as well as random thoughts. How long would I stay in Boston? How long in the apartment? Is this temporary? What is permanent? Will I buy a place? Will I settle with a person? Will he need to take care of me? What are apartments like in Boston if he got one for graduate school? Wow, everything (MIT, Harvard, BU etc) is so close you can see one from the other. What science labs are there in Cambridge? Which companies? What are they doing? How long will I work? When would I retire? When did I learn to play billiards? What are my current projects? Do I see baseball? Hockey?
+Why would someone go to see baseball in Worcester if they could in Fenway? Why would anyone move to Burlington VT for college? Or North Adams?
+
+It'll take some time to process. I may write him a mail; it's taken me a couple days to actually get the meaning, what's really on his mind from his questions and comments. Does generally change my thinking about how I may communicate with him.
+
+I've had a hard time concentrating on work. naps, trying to do one thing at a time. I have been following through on at least "practicing" some of the exercises on my list so they'll be in memory. Actually doing them? Some of them are hard and pull muscles I didn't realize existed. Really testing the ground, but even moving gives me confidence. Choosing gymnastics rings is hard-hard but good. Much harder as for each exercise, the entire body is caught up in trying to balance and stabilize, as well as doing the specific movement.
+
+My watch just dinged 11:00 so I have to switch back to work. One thing at a time. I may have a very small present for you when I arrive tomorrow night. Also, I'm thinking of packing my one largest black backpack and folding things neatly (and hoping for an iron in Portlan). I can attach my gray small bag for carrying in Portland. That's the plan as of now. I'll have to watch youtube videos on folding. I use a clipboard as a folding template for my shirts. You'll laugh but it works.
+
+I'm hoping this week is graceful after all last week's drama. I know a lot of food logistics (you need a PA to do these things). I did peek at the weather for PWM, looks good after a few drops on Thursday. I'll over-water the plants before I leave Wednesday night. More contained than the deck, and mostly long-term plants which are happy to be watered once a week (or they've gotten used to it). If I get to it, I'll stop and get a small loaner laptop.
+
+Ok, all for this moment Trixi... good day to you...
+** 2025-11 November
+*** 2025-11-11 Tuesday
+**** [2025-11-11 Tue] We are all we have
+*** [2025-11-11 Tue] * 08:11 letting go of people just doing what they want. No anger, not unfair. It's all systems.
+*** 2025-11-14 Friday
+**** [#B] [2025-11-14 Fri] get orgimi for me, adam, eric      :futureproject:
+ [2025-11-14 Fri]
+*** 2025-11-29 Saturday
+**** [2025-11-29 Sat] Mary Thanksgiving Old Mill
+ [2025-11-29 Sat]
+ Mary and Chuck having nightmares.
+* DONE Hampton Inn on Saturday
+CLOSED: [2025-09-29 Mon 11:34] SCHEDULED: <2025-09-27 Sat>
+- State "DONE"       from "TODO"       [2025-09-29 Mon 11:34]
+[2025-09-24 Wed 11:46]
+* new actions
+** DONE [#A] REALID mat fedex                                          :comm:
+CLOSED: [2025-11-06 Thu 07:21] SCHEDULED: <2025-11-04 Tue 14:00>
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-11-06 Thu 07:21]
+:END:
+
+** DONE [#A] get SSN for realID. W2 or apply to gov't?
+CLOSED: [2025-11-08 Sat 20:28] SCHEDULED: <2025-11-09 Sun 13:00>
+:LOGBOOK:
+- State "DONE"       from "WAITING"    [2025-11-08 Sat 20:28]
+:END:
+ [2025-11-06 Thu]
+** TODO [#B] order new england maps for adam
+ [2025-11-14 Fri]
+** DONE [#A] book saturday and wed night zipcars
+CLOSED: [2025-12-18 Thu 04:06] SCHEDULED: <2025-12-16 Tue>
+- State "DONE"       from "TODO"       [2025-12-18 Thu 04:06]
+ [2025-12-16 Tue]
+
+* TODO [#A] Church
+SCHEDULED: <2026-01-04 Sun 10:30 +1w>
+:PROPERTIES:
+:LAST_REPEAT: [2025-12-10 Wed 23:50]
+:END:
+- State "DONE"       from "TODO"       [2025-12-10 Wed 23:50]
+- State "DONE"       from "TODO"       [2025-12-10 Wed 23:49]
+- State "DONE"       from "TODO"       [2025-11-24 Mon 09:41]
+- State "DONE"       from "TODO"       [2025-11-24 Mon 09:41]
+- State "DONE"       from "TODO"       [2025-11-24 Mon 09:40]
+[2025-11-08 Sat 22:20]
+
+* TODO Bill’s service
+SCHEDULED: <2026-01-03 Sat 13:00>
+[2025-12-31 Wed 11:49]

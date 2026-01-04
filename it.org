@@ -1,0 +1,29 @@
+#+title: it.org
+* file parameters
+#+STARTUP: overview
+#+columns: %30item %20scheduled %20lameshit
+#+ARCHIVE: ~/Documents/org/beorg/archive/it_archive.org::datetree/
+* actions
+** TODO [#C] fix org contacts so I can see birthdays
+** TODO [#B] figure out org-roam adding properties to each addition to the file 
+ [2025-11-11 Tue] 
+* new actions
+** TODO remote into remote machine. steps. probably ftp 1st.  
+ [2025-11-14 Fri] 
+** get best client setup. practice using libraries? get new ipad? get mini computer?  
+ [2025-11-14 Fri] 
+** TODO emacs has to contact plantuml every time it starts 
+ [2025-11-14 Fri] 
+** TODO * fix org mode state colors, don't see any               
+ 
+ [2025-11-17 Mon]
+** TODO create glocal default settings for plantuml, instead of file by file.  
+ [2025-12-14 Sun] 
+** TODO visual line more for all files, or all org-roam files 
+ [2025-12-14 Sun] 
+* 2025
+** 2025-12 December
+*** 2025-12-14 Sunday
+**** use use-package and straight.el 
+ [2025-12-14 Sun] 
+ 
